@@ -1,0 +1,3668 @@
+{
+  "title": "Ngân hàng câu hỏi ôn tập Tư tưởng Hồ Chí Minh",
+  "total_questions": 241,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "count": 6
+    },
+    {
+      "chapter": 2,
+      "title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "count": 60
+    },
+    {
+      "chapter": 3,
+      "title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "count": 60
+    },
+    {
+      "chapter": 4,
+      "title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "count": 44
+    },
+    {
+      "chapter": 5,
+      "title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "count": 36
+    },
+    {
+      "chapter": 6,
+      "title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "count": 35
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "chapter_title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "question_number": 1,
+      "type": "multiple_choice",
+      "question": "Chỉ ra đáp án đúng về khái niệm tư tưởng Hồ Chí Minh “Tư tưởng Hồ Chí Minh là hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của [......], kết quả của sự vận dụng và phát triển sáng tạo [..... ] vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”?",
+      "options": {
+        "A": "cách mạng Tháng 10 Nga/ Chủ nghĩa Mác – Lênin",
+        "B": "cách mạng Việt Nam/ Chủ nghĩa Mác – Lênin",
+        "C": "Việt Nam/ Chủ nghĩa Mác",
+        "D": "Thế giới/ Chủ nghĩa Mác"
+      },
+      "answer": "B",
+      "answer_text": "cách mạng Việt Nam/ Chủ nghĩa Mác – Lênin"
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "chapter_title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "question_number": 2,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng nhất:",
+      "options": {
+        "A": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thực tế của nước ta.",
+        "B": "Tư tưởng Hồ Chí Minh là kết quả của sự phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thực tế của nước ta.",
+        "C": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta.",
+        "D": "Tư tưởng Hồ Chí Minh là kết quả của sự sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thực tế của nước ta"
+      },
+      "answer": "C",
+      "answer_text": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta."
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "chapter_title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "question_number": 3,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ tư tưởng Hồ Chí Minh có vị trí như thế nào trong hệ thống tư tưởng của Đảng cộng Sản Việt Nam?",
+      "options": {
+        "A": "Là một bộ phận trong hệ thống tư tưởng của Đảng",
+        "B": "Là bộ phận quan trọng trong hệ thống tư tưởng của Đảng",
+        "C": "Là bộ phận rất quan trọng trong hệ thống tư tưởng của Đảng",
+        "D": "Là bộ phận nền tảng, kim chỉ nam cho hành động của Đảng"
+      },
+      "answer": "D",
+      "answer_text": "Là bộ phận nền tảng, kim chỉ nam cho hành động của Đảng"
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "chapter_title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "question_number": 4,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện mệnh đề của Đảng được đưa ra trong Đại hội đại biểu toàn quốc lần thứ V “Đảng phải đặc biệt coi trọng việc tổ chức học tập một cách có [......] tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng”",
+      "options": null,
+      "answer": "hệ thống",
+      "answer_text": "hệ thống"
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "question_number": 5,
+      "type": "multiple_choice",
+      "question": "Trong nghiên cứu, học tập tư tưởng Hồ Chí Minh, khôg có sự tuyệt đối hóa mặt nào giữa lý luận và thực tiễn, thể hiện phương pháp luận nào trong nghiên cứu tư tưởng của người?",
+      "options": {
+        "A": "Thống nhất tính đảng và tính khoa học",
+        "B": "Thống nhất lý luận và thực tiễn",
+        "C": "Quan điểm lịch sử cụ thể",
+        "D": "Quan điểm toàn diện và hệ thống"
+      },
+      "answer": "B",
+      "answer_text": "Thống nhất lý luận và thực tiễn"
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Chương 1: Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+      "question_number": 6,
+      "type": "multiple_choice",
+      "question": "UNESCO đã đưa ra Nghị quyết ghi nhận năm 1990 sẽ đánh dấu bao nhiêu năm kỷ niệm ngày snh của Chủ tịch Hồ Chí Minh?",
+      "options": {
+        "A": "80 năm",
+        "B": "90 năm",
+        "C": "100 năm",
+        "D": "110 năm"
+      },
+      "answer": "C",
+      "answer_text": "100 năm"
+    },
+    {
+      "id": 7,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 1,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng. Quốc tế Cộng sản (Quốc tế III) ra đời vào năm nào?",
+      "options": {
+        "A": "1917",
+        "B": "1918",
+        "C": "1919",
+        "D": "1920"
+      },
+      "answer": "C",
+      "answer_text": "1919"
+    },
+    {
+      "id": 8,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 2,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng. Chủ nghĩa Tam dân là quan điểm của:",
+      "options": {
+        "A": "Khổng Tử",
+        "B": "Tôn Trung Sơn",
+        "C": "Lão Tử",
+        "D": "Mao Trạch Đông"
+      },
+      "answer": "B",
+      "answer_text": "Tôn Trung Sơn"
+    },
+    {
+      "id": 9,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 3,
+      "type": "multiple_choice",
+      "question": "Năm 1919, Nguyễn Ái Quốc gửi đến Hội nghị Vécxây văn bản:",
+      "options": {
+        "A": "Bản án chế độ thực dân Pháp",
+        "B": "Bản yêu sách của các dân tộc thuộc địa",
+        "C": "Bản yêu sách của nhân dân An Nam",
+        "D": "Đường cách mệnh"
+      },
+      "answer": "C",
+      "answer_text": "Bản yêu sách của nhân dân An Nam"
+    },
+    {
+      "id": 10,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 4,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng: Sau quá trình bôn ba tìm đường cứu nước, Hồ Chí Minh trở về Việt Nam ngày?",
+      "options": {
+        "A": "21-8-1941",
+        "B": "28-1-1941",
+        "C": "21-9-1941",
+        "D": "29-1-1941"
+      },
+      "answer": "B",
+      "answer_text": "28-1-1941"
+    },
+    {
+      "id": 11,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 5,
+      "type": "multiple_choice",
+      "question": "Làm rõ ngày 19-12-1946, Hồ Chí Minh đã đọc trước quốc dân đồng bào tác phẩm:",
+      "options": {
+        "A": "Tuyên ngôn độc lập",
+        "B": "Lời kêu gọi toàn dân kháng chiến",
+        "C": "Kháng chiến nhất định thắng lợi.",
+        "D": "Lời kêu gọi toàn quốc kháng chiến"
+      },
+      "answer": "D",
+      "answer_text": "Lời kêu gọi toàn quốc kháng chiến"
+    },
+    {
+      "id": 12,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 6,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng. Trong “Tuyên ngôn độc lập” năm 1945, Hồ Chí Minh đã trích tác phẩm nào dưới đây?",
+      "options": {
+        "A": "Tuyên ngôn nhân quyền và dân quyền của cách mạng Pháp",
+        "B": "Tuyên ngôn độc lập của cách mạng Mỹ",
+        "C": "Cả A và B đều đúng",
+        "D": "Cả A và B đều sai"
+      },
+      "answer": "C",
+      "answer_text": "Cả A và B đều đúng"
+    },
+    {
+      "id": 13,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 7,
+      "type": "multiple_choice",
+      "question": "Lựa chọn sự kiện đánh dấu hệ tư tưởng phong kiến ở Việt Nam tỏ ra lỗi thời trước các nhiệm vụ lịch sử?",
+      "options": {
+        "A": "Phong trào Cần Vương thất bại",
+        "B": "Phong trào Duy tân thất bại",
+        "C": "Thực dân Pháp tiến hành công cuộc khai thác thuộc địa ở Việt Nam",
+        "D": "Nhà Nguyễn ký Hiệp ước Patơnôtre với Pháp"
+      },
+      "answer": "A",
+      "answer_text": "Phong trào Cần Vương thất bại"
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 8,
+      "type": "multiple_choice",
+      "question": "Phong trào cách mạng do Hoàng Hoa Thám lãnh đạo ở Yên Thế cuối thế kỷ 19, đầu thế kỷ 20 theo khuynh hướng gì?",
+      "options": {
+        "A": "Dân chủ Tư sản",
+        "B": "Phong kiến",
+        "C": "Nông dân",
+        "D": "Công nhân"
+      },
+      "answer": "B",
+      "answer_text": "Phong kiến"
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 9,
+      "type": "multiple_choice",
+      "question": "Cách mạng Tư sản Pháp đã đưa ra khẩu hiệu gì?",
+      "options": {
+        "A": "Không có gì quý hơn độc lập tự do",
+        "B": "Tự do – Bình đẳng – Bác ái",
+        "C": "Tuyên ngôn nhân quyền",
+        "D": "Tuyên ngôn độc lập"
+      },
+      "answer": "B",
+      "answer_text": "Tự do – Bình đẳng – Bác ái"
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 10,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng: Sự kiện nào đánh dấu Hồ Chí Minh trở thành người cộng sản:",
+      "options": {
+        "A": "Biểu quyết tán thành Quốc tế Cộng sản",
+        "B": "Tham gia sáng lập Đảng Cộng sản Pháp",
+        "C": "Biểu quyết tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp",
+        "D": "Sáng lập Đảng Cộng sản Việt Nam"
+      },
+      "answer": "C",
+      "answer_text": "Biểu quyết tán thành Quốc tế Cộng sản, tham gia sáng lập Đảng Cộng sản Pháp"
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 11,
+      "type": "multiple_choice",
+      "question": "Tác phẩm Bản án chế độ thực dan Pháp viết bằng tiếng Pháp được xuất bản lần đầu tiên ở:",
+      "options": {
+        "A": "Việt Nam",
+        "B": "Pari",
+        "C": "Quảng Châu",
+        "D": "Liên Xô"
+      },
+      "answer": "B",
+      "answer_text": "Pari"
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 12,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng. Yếu tố đóng vai trò cơ sở thế giới quan và phương pháp luận của Tư tưởng Hồ Chí Minh là:",
+      "options": {
+        "A": "Chủ nghĩa Mác – Lênin",
+        "B": "Truyền thống văn hóa dân tộc",
+        "C": "Chủ nghĩa yêu nước Việt Nam",
+        "D": "Chủ nghĩa nhân văn"
+      },
+      "answer": "A",
+      "answer_text": "Chủ nghĩa Mác – Lênin"
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 13,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ các giai cấp mới xuất hiện ở Việt Nam trong đầu thế kỷ XX là:",
+      "options": {
+        "A": "Công nhân và tư sản",
+        "B": "Tư sản",
+        "C": "Công nhân",
+        "D": "Phong kiến"
+      },
+      "answer": "A",
+      "answer_text": "Công nhân và tư sản"
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 14,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: Tác phẩm nào dưới đây được in từ các bài giảng của Hồ Chí Minh cho các lớp tập huấn ở Quảng Châu của Hội Việt Nam cách mạng thanh niên?",
+      "options": {
+        "A": "Nhật ký trong tù",
+        "B": "Đường cách mệnh",
+        "C": "Bản án chế độ thực dân Pháp",
+        "D": "Cương lĩnh chính trị đầu tiên của Đảng"
+      },
+      "answer": "B",
+      "answer_text": "Đường cách mệnh"
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 15,
+      "type": "multiple_choice",
+      "question": "Chỉ ra đáp án đúng: Tác phẩm của Hồ Chí Minh nhằm tố cáo tội ác của thực dân Pháp ở Đông Dương?",
+      "options": {
+        "A": "Bản án chế độ thực dân Pháp",
+        "B": "Lời kêu gọi toàn quốc kháng chiến",
+        "C": "Đường cách mệnh",
+        "D": "Nhật ký trong tù"
+      },
+      "answer": "A",
+      "answer_text": "Bản án chế độ thực dân Pháp"
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 16,
+      "type": "multiple_choice",
+      "question": "Đâu là giai đoạn Nguyễn Ái Quốc tìm ra con đường cứu nước cho dân tộc Việt Nam?",
+      "options": {
+        "A": "Thời kỳ trước năm 1911",
+        "B": "Thời kỳ 1911 – 1920",
+        "C": "Thời kỳ 1920 – 1930",
+        "D": "Thời kỳ 1930 – 1941"
+      },
+      "answer": "B",
+      "answer_text": "Thời kỳ 1911 – 1920"
+    },
+    {
+      "id": 23,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 17,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Thời kỳ Nguyễn Ái Quốc hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam:",
+      "options": {
+        "A": "Thời kỳ trước năm 1911",
+        "B": "Thời kỳ 1911 – 1920",
+        "C": "Thời kỳ 1920 – 1930",
+        "D": "Thời kỳ 1930 – 1941"
+      },
+      "answer": "C",
+      "answer_text": "Thời kỳ 1920 – 1930"
+    },
+    {
+      "id": 24,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 18,
+      "type": "multiple_choice",
+      "question": "Phong trào Khởi nghĩa nông dân Yên Thế ở Việt Nam cuối thế kỷ XIX đầu thế kỷ XX, diễn ra vào thời gian nào?",
+      "options": {
+        "A": "1885 – 1888",
+        "B": "1884 – 1913",
+        "C": "1905 - 1909",
+        "D": "1906 - 1908"
+      },
+      "answer": "B",
+      "answer_text": "1884 – 1913"
+    },
+    {
+      "id": 25,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 19,
+      "type": "multiple_choice",
+      "question": "Phong trào Cần Vương ở Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX diễn ra vào thời gian nào?",
+      "options": {
+        "A": "1885 – 1888",
+        "B": "1884 – 1913",
+        "C": "1905 - 1909",
+        "D": "1906 - 1908"
+      },
+      "answer": "A",
+      "answer_text": "1885 – 1888"
+    },
+    {
+      "id": 26,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 20,
+      "type": "multiple_choice",
+      "question": "Phong trào Duy Tân ở Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX diễn ra vào thời gian nào?",
+      "options": {
+        "A": "1885 – 1888",
+        "B": "1884 – 1913",
+        "C": "1905 - 1909",
+        "D": "1906 - 1908"
+      },
+      "answer": "D",
+      "answer_text": "1906 - 1908"
+    },
+    {
+      "id": 27,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 21,
+      "type": "multiple_choice",
+      "question": "Biện luận để tìm ra đáp án đúng. Sự kiện nào đánh dấu chủ nghĩa xã hội trở thành hiện thực trên thế giới?",
+      "options": {
+        "A": "Cách mạng tháng 8 năm 1945 thành công",
+        "B": "Cách mạng Tháng Mười Nga thành công",
+        "C": "Cách mạng Tân Hợi Trung Quốc thành công",
+        "D": "Cách mạng Pháp thành công"
+      },
+      "answer": "B",
+      "answer_text": "Cách mạng Tháng Mười Nga thành công"
+    },
+    {
+      "id": 28,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 22,
+      "type": "multiple_choice",
+      "question": "Phong trào cách mạng nào ở Trung Quốc thành công vào giai đoạn đầu thế kỷ 20?",
+      "options": {
+        "A": "Cách mạng Tân Hợi Trung Quốc thành công",
+        "B": "Phong trào Canh Tân",
+        "C": "Phong trào cách mạng dân chủ Tư Sản",
+        "D": "Cách mạng kiểu mới"
+      },
+      "answer": "A",
+      "answer_text": "Cách mạng Tân Hợi Trung Quốc thành công"
+    },
+    {
+      "id": 29,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 23,
+      "type": "multiple_choice",
+      "question": "Mặt trận nào ở Việt Nam ra đời vào ngày 19/5/1945",
+      "options": {
+        "A": "Mặt trận dân tộc giải phóng",
+        "B": "Mặt trận dân chủ Đông Dương",
+        "C": "Mặt trận Việt Minh",
+        "D": "Mặt trận Tổ quốc Việt Nam"
+      },
+      "answer": "C",
+      "answer_text": "Mặt trận Việt Minh"
+    },
+    {
+      "id": 30,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 24,
+      "type": "multiple_choice",
+      "question": "Suy luận để chọn đáp án đúng: Chủ trương “cầu ngoại viện, dùng bạo lực để khôi phục độc lập” đầu thế kỷ XX là chủ trương của ai?",
+      "options": {
+        "A": "Phan Châu Trinh",
+        "B": "Lương Văn Can",
+        "C": "Phan Bội Châu",
+        "D": "Nguyễn An Ninh"
+      },
+      "answer": "C",
+      "answer_text": "Phan Bội Châu"
+    },
+    {
+      "id": 31,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 25,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng. Phong trào cách mạng do Lương Văn Can, Nguyễn Quyền và một số nhân sĩ phát động từ tháng 3 đến tháng 11/1907 là phong trào:",
+      "options": {
+        "A": "Việt Nam Quốc dân Đảng",
+        "B": "Phong trào Đông Kinh Nghĩa Thục",
+        "C": "Phong trào nông dân Yên Thế",
+        "D": "Phong trào dân chủ Tư sản"
+      },
+      "answer": "B",
+      "answer_text": "Phong trào Đông Kinh Nghĩa Thục"
+    },
+    {
+      "id": 32,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 26,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng. Cách mạng Tháng Mười Nga năm 1917 đã đánh đổ giai cấp nào?",
+      "options": {
+        "A": "Giai cấp chủ nô và địa chủ phong kiến",
+        "B": "Giai cấp vô sản và tư sản",
+        "C": "Giai cấp tư sản và chủ nô",
+        "D": "Giai cấp tư sản và địa chủ phong kiến"
+      },
+      "answer": "D",
+      "answer_text": "Giai cấp tư sản và địa chủ phong kiến"
+    },
+    {
+      "id": 33,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 27,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời chính xác. Tổ chức ra đời vào tháng 3/1919 là:",
+      "options": {
+        "A": "Đảng cộng sản Pháp",
+        "B": "Quốc tế cộng sản",
+        "C": "Hội dân tộc các thuộc địa ở Pháp",
+        "D": "Mặt trận Việt Minh"
+      },
+      "answer": "B",
+      "answer_text": "Quốc tế cộng sản"
+    },
+    {
+      "id": 34,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 28,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng để hoàn thiện mệnh đề sau “[......] là giá trị xuyên suốt trong những truyền thống tốt đẹp của dân tộc Việt Nam”",
+      "options": {
+        "A": "Tinh thần yêu nước",
+        "B": "Lòng dũng cảm",
+        "C": "Chủ nghĩa yêu nước",
+        "D": "Chủ nghĩa nhân đạo"
+      },
+      "answer": "C",
+      "answer_text": "Chủ nghĩa yêu nước"
+    },
+    {
+      "id": 35,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 29,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng. Hồ Chí Minh khẳng định: “Nước Việt Nam có quyền được hưởng [.....]’’",
+      "options": {
+        "A": "Tự do độc lập",
+        "B": "Tự do và độc lập",
+        "C": "Độc lập tự do",
+        "D": "Độc lập và tự do"
+      },
+      "answer": "B",
+      "answer_text": "Tự do và độc lập"
+    },
+    {
+      "id": 36,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 30,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Nguồn gốc lý luận hình thành tư tưởng Hồ Chí Minh là:",
+      "options": {
+        "A": "Chủ nghĩa Mác - Lênin, tinh hoa văn hóa của nhân loại",
+        "B": "Giá trị truyền thống tốt đẹp của dân tộc Việt Nam",
+        "C": "Tình hình Việt Nam và thế giới giai đoạn cuối thế kỷ 19, đầu thế kỷ 20",
+        "D": "Cả A và B"
+      },
+      "answer": "A",
+      "answer_text": "Chủ nghĩa Mác - Lênin, tinh hoa văn hóa của nhân loại"
+    },
+    {
+      "id": 37,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 31,
+      "type": "multiple_choice",
+      "question": "Theo tư tưởng Hồ Chí Minh thì nhân tố nào là vốn quý nhất, là nhân tố quyết định thành công của cách mạng?",
+      "options": {
+        "A": "Đảng, Nhà nước và nhân dân",
+        "B": "Công nhân, nông dân",
+        "C": "Con người",
+        "D": "Cả A và B"
+      },
+      "answer": "C",
+      "answer_text": "Con người"
+    },
+    {
+      "id": 38,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 32,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng. Hồ Chí Minh đã kế thừa tư tưởng gì Phật giáo?",
+      "options": {
+        "A": "Công bằng, bác ái, nhân, nghĩa, lễ, trí, dũng, tín, liêm",
+        "B": "Từ bi, vị tha, yêu thương con người",
+        "C": "Độc lập, tự do, mưu cầu hạnh phúc",
+        "D": "Cả A,B,C đều đúng"
+      },
+      "answer": "B",
+      "answer_text": "Từ bi, vị tha, yêu thương con người"
+    },
+    {
+      "id": 39,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 33,
+      "type": "multiple_choice",
+      "question": "Hãy chọn câu trả lời đúng nhất. Hồ Chí Minh khẳng định “Chỉ có những người [....] chân chính mới thu được những điều hiểu biết quý báu của các đời trước để lại”",
+      "options": {
+        "A": "Cách mạng",
+        "B": "Yêu nước",
+        "C": "Các mạng yêu nước",
+        "D": "Tự do"
+      },
+      "answer": "A",
+      "answer_text": "Cách mạng"
+    },
+    {
+      "id": 40,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 34,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng. Tiếp thu tư tưởng của Đạo giáo, Hồ Chí Minh đã kêu gọi nhân dân ta:",
+      "options": {
+        "A": "“Kháng chiến kiến quốc”",
+        "B": "“Tết trồng cây”",
+        "C": "“Sống tốt đời, đẹp đạo”",
+        "D": "Cả A,B,C đều đúng"
+      },
+      "answer": "B",
+      "answer_text": "“Tết trồng cây”"
+    },
+    {
+      "id": 41,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 35,
+      "type": "fill_in_blank",
+      "question": "Hãy điền từ còn thiếu để có nhận định đúng. Hồ Chí Minh khẳng định “Chỉ có [......] là dũng cảm nhất, cách mạng nhất, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”.",
+      "options": null,
+      "answer": "công nhân",
+      "answer_text": "công nhân"
+    },
+    {
+      "id": 42,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 36,
+      "type": "fill_in_blank",
+      "question": "Hoàn tất đoạn trích trong bản Tuyên ngôn độc lập của Hồ Chí Minh “Toàn thể [......] quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do và độc lập ấy”",
+      "options": null,
+      "answer": "dân tộc Việt Nam",
+      "answer_text": "dân tộc Việt Nam"
+    },
+    {
+      "id": 43,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 37,
+      "type": "fill_in_blank",
+      "question": "Xây dựng đáp án đúng cho câu nói của Hồ Chí Minh: “Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mạng nhất là [......]”.",
+      "options": null,
+      "answer": "chủ nghĩa Mác Lênin",
+      "answer_text": "chủ nghĩa Mác Lênin"
+    },
+    {
+      "id": 44,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 38,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng vào khẳng định của Hồ Chí Minh “Cách mạng Việt Nam phải có [......] với chủ nghĩa Mác - Lênin làm cốt để lãnh đạo”",
+      "options": null,
+      "answer": "đảng cộng sản",
+      "answer_text": "đảng cộng sản"
+    },
+    {
+      "id": 45,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 39,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện nội dung tư tưởng Hồ Chí Minh trong đoạn trích sau: “[......] tôi hết lòng hết sức phục vụ Tổ quốc, phục vụ cách mạng, phục vụ nhân dân”",
+      "options": null,
+      "answer": "suốt đời",
+      "answer_text": "suốt đời"
+    },
+    {
+      "id": 46,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 40,
+      "type": "fill_in_blank",
+      "question": "Điền từ còn thiếu để hoàn thiện tư tưởng Hồ Chí Minh thể hiện trong nội dung sau: “Nay dù phải từ biệt [......] này, tôi không có điều gì phải hối hận, chỉ tiếc là tiếc rằng không được phục vụ lâu hơn nữa, nhiều hơn nữa”",
+      "options": null,
+      "answer": "thế giới",
+      "answer_text": "thế giới"
+    },
+    {
+      "id": 47,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 41,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện lời khẳng định của Hồ Chí Minh trong Hội nghị Ban Chấp hành Trung ương Đảng “Trong lúc này quyền lợi dân tộc [......] cao hơn hết thảy”",
+      "options": null,
+      "answer": "giải phóng",
+      "answer_text": "giải phóng"
+    },
+    {
+      "id": 48,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 42,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện khẳng định của Hồ Chí Minh được đưa ra trong Hội nghị Ban chấp hành Trung ương Đảng (5/1941) “Chúng ta phải [......] lại đánh đổ bọn đế quốc và bọn Việt gian đặng cứu giống nòi ra khỏi nước sôi lửa bỏng”",
+      "options": null,
+      "answer": "đoàn kết",
+      "answer_text": "đoàn kết"
+    },
+    {
+      "id": 49,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 43,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng để điền vào nội dung mệnh. Hồ Chí Minh nhận định: “Học thuyết [......] có ưu điểm là sự tu dưỡng đạo đức cá nhân”",
+      "options": null,
+      "answer": "Khổng Tử",
+      "answer_text": "Khổng Tử"
+    },
+    {
+      "id": 50,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 44,
+      "type": "multiple_choice",
+      "question": "Chỉ ra đâu là cơ sở hình thành thế giới quan và phương pháp luận của Hồ Chí Minh?",
+      "options": {
+        "A": "Phẩm chất đạo đức, năng lực",
+        "B": "Tinh hoa văn hóa nhân loại",
+        "C": "Chủ nghĩa Mác - Lênin",
+        "D": "Truyền thống tốt đẹp của dân tộc Việt Nam"
+      },
+      "answer": "C",
+      "answer_text": "Chủ nghĩa Mác - Lênin"
+    },
+    {
+      "id": 51,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 45,
+      "type": "fill_in_blank",
+      "question": "Điền từ để hoàn thiện nội dung mệnh đề sau: “Hồ Chí Minh thành lập Đảng Cộng sản Việt Nam với [......] chính trị đúng đắn và sáng tạo đã chấm dứt cuộc khủng hoảng về đường lối cứu nước”",
+      "options": null,
+      "answer": "cương lĩnh",
+      "answer_text": "cương lĩnh"
+    },
+    {
+      "id": 52,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 46,
+      "type": "multiple_choice",
+      "question": "Chủ trương “Khai dân trí, chấn dân khí, hậu dân sinh” đầu thế kỷ XX là chủ trương của ai?",
+      "options": {
+        "A": "Nguyễn An Ninh",
+        "B": "Phan Bội Châu",
+        "C": "Lương Văn Can",
+        "D": "Phan Châu Trinh"
+      },
+      "answer": "D",
+      "answer_text": "Phan Châu Trinh"
+    },
+    {
+      "id": 53,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 47,
+      "type": "multiple_choice",
+      "question": "Cân đối để có đáp áp đúng. Nội dung sau được trích trong tác phẩm nào của Hồ Chí Minh: “Suốt đời tôi hết lòng hết sức phục vụ Tổ quốc, phục vụ cách mạng, phục vụ nhân dân. Nay dù phải từ biệt thế giới này, tôi không có điều gì phải hối hận, chỉ tiếc là tiếc rằng không được phục vụ lâu hơn nữa, nhiều hơn nữa”.",
+      "options": {
+        "A": "Sửa đổi lối làm việc",
+        "B": "Kính cáo đồng bào",
+        "C": "Di chúc",
+        "D": "Cả ba đáp án đều sai"
+      },
+      "answer": "C",
+      "answer_text": "Di chúc"
+    },
+    {
+      "id": 54,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 48,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng. Hồ Chí Minh khẳng định: “Chúng tôi giành được thắng lợi đó trước hết là nhờ cái vũ khí không gì thay thế được là [.....]”",
+      "options": {
+        "A": "Đoàn kết dân tộc",
+        "B": "Liên minh giai cấp",
+        "C": "Chủ nghĩa Mác - Lênin",
+        "D": "Tinh thần yêu nước"
+      },
+      "answer": "C",
+      "answer_text": "Chủ nghĩa Mác - Lênin"
+    },
+    {
+      "id": 55,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 49,
+      "type": "multiple_choice",
+      "question": "Chỉ ra phương án trả lời đúng. Chánh cương vắn tắt, Sách lược vắn tắt, Chương trình tóm tắt do Nguyễn Ái Quốc soạn thảo năm 1930 được gọi là:",
+      "options": {
+        "A": "Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam",
+        "B": "Luận cương chính trị đầu tiên của Đảng Cộng sản Việt Nam",
+        "C": "Đường lối chính trị đầu tiên của Đảng Cộng sản Việt Nam",
+        "D": "Tuyên ngôn độc lập"
+      },
+      "answer": "A",
+      "answer_text": "Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam"
+    },
+    {
+      "id": 56,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 50,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng. Hồ Chí Minh mong muốn “Toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới”. Tư tưởng này được Hồ Chí Minh đưa ra trong văn kiện nào?",
+      "options": {
+        "A": "Đường cách mệnh",
+        "B": "Bản án chế độ thực dân Pháp",
+        "C": "Cả A và B",
+        "D": "Di chúc"
+      },
+      "answer": "D",
+      "answer_text": "Di chúc"
+    },
+    {
+      "id": 57,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 51,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng. Cơ sở lý luận nào quyết định bước phát triển mới về chất trong tư tưởng Hồ Chí Minh?",
+      "options": {
+        "A": "Tinh hoa văn hóa nhân loại",
+        "B": "Truyền thống tốt đẹp của dân tộc Việt Nam",
+        "C": "Chủ nghĩa Mác - Lênin",
+        "D": "Cả A,B,C đều đúng"
+      },
+      "answer": "C",
+      "answer_text": "Chủ nghĩa Mác - Lênin"
+    },
+    {
+      "id": 58,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 52,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện nội dung tư tưởng Hồ Chí Minh về hợp tác Quốc tế bằng cách điền từ đúng vào khẳng định sau: “Làm bạn với tất cả mọi nước [......] và không gây thù oán với ai”",
+      "options": null,
+      "answer": "dân chủ",
+      "answer_text": "dân chủ"
+    },
+    {
+      "id": 59,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 53,
+      "type": "multiple_choice",
+      "question": "Thực dân Pháp chính thức nổ súng xâm lược nước ta năm nào?",
+      "options": {
+        "A": "1830",
+        "B": "1858",
+        "C": "1930",
+        "D": "1945"
+      },
+      "answer": "B",
+      "answer_text": "1858"
+    },
+    {
+      "id": 60,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 54,
+      "type": "multiple_choice",
+      "question": "Phong trào khởi nghĩa nông dân Yên thế do ai lãnh đạo?",
+      "options": {
+        "A": "Phan Bội Châu",
+        "B": "Phan Đình Phùng",
+        "C": "Trương Định",
+        "D": "Hoàng Hoa Thám"
+      },
+      "answer": "D",
+      "answer_text": "Hoàng Hoa Thám"
+    },
+    {
+      "id": 61,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 55,
+      "type": "multiple_choice",
+      "question": "Phong trào Đông Du do ai khởi xướng?",
+      "options": {
+        "A": "Phan Bội Châu",
+        "B": "Phan Đình Phùng",
+        "C": "Nguyễn Thiện Thuật",
+        "D": "Phan Châu Trinh"
+      },
+      "answer": "A",
+      "answer_text": "Phan Bội Châu"
+    },
+    {
+      "id": 62,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 56,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh kế thừa và phát triển tư tưởng từ bi, vị tha, yêu thương con người, khuyến khích làm việc thiện, chống lại điều ác của:",
+      "options": {
+        "A": "Đạo giáo",
+        "B": "Nho giáo",
+        "C": "Phật giáo",
+        "D": "Chủ nghĩa tam dân"
+      },
+      "answer": "C",
+      "answer_text": "Phật giáo"
+    },
+    {
+      "id": 63,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 57,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh làm thầy giáo dạy học ở Trường Dục Thanh (Phan Thiết) năm nào?",
+      "options": {
+        "A": "1908",
+        "B": "1910",
+        "C": "1911",
+        "D": "1917"
+      },
+      "answer": "B",
+      "answer_text": "1910"
+    },
+    {
+      "id": 64,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 58,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên vào thời gian nào?",
+      "options": {
+        "A": "6/1911",
+        "B": "3/1919",
+        "C": "7/1920",
+        "D": "12/1920"
+      },
+      "answer": "D",
+      "answer_text": "12/1920"
+    },
+    {
+      "id": 65,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 59,
+      "type": "multiple_choice",
+      "question": "Tổ chức nào được thành lập vào ngày 19/5/1941?",
+      "options": {
+        "A": "Việt Nam tuyên truyền giải phóng quân",
+        "B": "Mặt trận Việt Minh",
+        "C": "An Nam Cộng sản Đảng",
+        "D": "Đông Dương Cộng sản Đảng"
+      },
+      "answer": "B",
+      "answer_text": "Mặt trận Việt Minh"
+    },
+    {
+      "id": 66,
+      "chapter": 2,
+      "chapter_title": "Chương 2: Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh",
+      "question_number": 60,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh nêu ra chân lý “Không có gì quý hơn độc lập, tự do” trong văn bản nào?",
+      "options": {
+        "A": "Lời kêu gọi đồng bào và chiến sĩ cả nước",
+        "B": "Lời kêu gọi toàn quốc kháng chiến",
+        "C": "Tuyên ngôn độc lập",
+        "D": "Di chúc"
+      },
+      "answer": "A",
+      "answer_text": "Lời kêu gọi đồng bào và chiến sĩ cả nước"
+    },
+    {
+      "id": 67,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 1,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ câu nói “Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy” của Hồ Chí Minh được trích trong tác phẩm nào?",
+      "options": {
+        "A": "Thư kêu gọi Tổng khởi nghĩa.",
+        "B": "Tuyên ngôn độc lập.",
+        "C": "Thư gửi đồng bào Nam Bộ.",
+        "D": "Lời kêu gọi toàn quốc kháng chiến."
+      },
+      "answer": "B",
+      "answer_text": "Tuyên ngôn độc lập."
+    },
+    {
+      "id": 68,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 2,
+      "type": "true_false",
+      "question": "Chủ nghĩa dân tộc theo Hồ Chí Minh là: Chủ nghĩa yêu nước và tinh thần dân tộc chân chính, đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 69,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 3,
+      "type": "multiple_choice",
+      "question": "Trong tư tưởng Hồ Chí Minh: Giải phóng dân tộc là vấn đề trên hết, trước hết; độc lập dân dân tộc gắn liền với [.....]",
+      "options": {
+        "A": "Chủ nghĩa xã hội.",
+        "B": "Chủ nghĩa dân tộc.",
+        "C": "Chủ nghĩa tư bản.",
+        "D": "Chủ nghĩa quốc tế trong sáng."
+      },
+      "answer": "A",
+      "answer_text": "Chủ nghĩa xã hội."
+    },
+    {
+      "id": 70,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 4,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng. Nguyễn Ái Quốc gửi bản “Yêu sách của nhân dân An Nam” đến Hội nghị Vécxây vào thời gian nào?",
+      "options": {
+        "A": "18/6/1917",
+        "B": "18/6/1918",
+        "C": "18/06/1919",
+        "D": "18/6/1920"
+      },
+      "answer": "C",
+      "answer_text": "18/06/1919"
+    },
+    {
+      "id": 71,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 5,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án đúng điền vào chỗ trống: “Nói một cách tóm tắt, mộc mạc, chủ nghĩa xã hội trước hết làm cho nhân dân lao động thoát nạn bần cùng, làm cho mọi người có [….], được ấm no và sống một cuộc đời hạnh phúc”",
+      "options": {
+        "A": "Cơm ăn áo mặc",
+        "B": "Học hành.",
+        "C": "Công ăn việc làm",
+        "D": "Cuộc sống ấm no."
+      },
+      "answer": "C",
+      "answer_text": "Công ăn việc làm"
+    },
+    {
+      "id": 72,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 6,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng để hoàn tất khẳng định của Hồ Chí Minh: “để phục vụ sự nghiệp cách mạng xã hội chủ nghĩa thì […] phải xã hội chủ nghĩa về nội dung và dân tộc về hình thức”.",
+      "options": {
+        "A": "Xã hội",
+        "B": "Văn hóa",
+        "C": "Kinh tế",
+        "D": "Chính trị"
+      },
+      "answer": "A",
+      "answer_text": "Xã hội"
+    },
+    {
+      "id": 73,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 7,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện tư tưởng của Hồ Chí Minh “yếu tố làm cho Chủ nghĩa xã hội bị kìm hãm, triệt tiêu, trì trệ, không có sức hấp dẫn đó là […..]”.",
+      "options": {
+        "A": "Chủ nghĩa cá nhân.",
+        "B": "Chủ nghĩa tư bản.",
+        "C": "Chủ nghĩa đế quốc.",
+        "D": "Giặc ngoại xâm."
+      },
+      "answer": "A",
+      "answer_text": "Chủ nghĩa cá nhân."
+    },
+    {
+      "id": 74,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 8,
+      "type": "multiple_choice",
+      "question": "Chỉ ra phương án đúng cho quan điểm của Hồ Chí Minh về mối quan hệ giữa nội lực và ngoại lực trong xây dựng CNXH ở Việt Nam?",
+      "options": {
+        "A": "Hồ Chí Minh coi nội lực là quyết định.",
+        "B": "Hồ Chí Minh coi ngoại lực là quyết định.",
+        "C": "Hồ Chí Minh coi nội lực và ngoại lực là như nhau.",
+        "D": "Hồ Chí Minh coi nội lực là quyết định nhất, coi ngoại lực là rất quan trọng."
+      },
+      "answer": "D",
+      "answer_text": "Hồ Chí Minh coi nội lực là quyết định nhất, coi ngoại lực là rất quan trọng."
+    },
+    {
+      "id": 75,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 9,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện tư tưởng của Hồ Chí Minh “Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường [....]”?",
+      "options": {
+        "A": "Cách mạng Vô sản",
+        "B": "Cách mạng thuộc địa",
+        "C": "Cách mạng Tư Sản",
+        "D": "Cách mạng nhân quyền"
+      },
+      "answer": "A",
+      "answer_text": "Cách mạng Vô sản"
+    },
+    {
+      "id": 76,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 10,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án đúng: Quan điểm của Hồ Chí Minh về bước đi xây dựng Chủ nghĩa xã hội ở Việt Nam: “Ta xây dựng chủ nghĩa xã hội từ hai bàn tay trắng đi lên thì khó khăn còn nhiều và lâu dài” “Phải làm dần dần”, “không thể [……]”.",
+      "options": {
+        "A": "làm nhanh.",
+        "B": "vội vàng được",
+        "C": "một sớm một chiều",
+        "D": "trông cậy mãi vào các nước bạn"
+      },
+      "answer": "C",
+      "answer_text": "một sớm một chiều"
+    },
+    {
+      "id": 77,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 11,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng. Theo Nguyễn Ái Quốc, cách mạng giải phóng dân tộc trong thời đại mới muốn giành được thắng lợi phải đi theo:",
+      "options": {
+        "A": "Cách mạng tư sản",
+        "B": "Cách mạng Phong kiến",
+        "C": "Con đường cách mạng vô sản",
+        "D": "Con đường cứu nước mà các bậc tiền bối đã đi"
+      },
+      "answer": "C",
+      "answer_text": "Con đường cách mạng vô sản"
+    },
+    {
+      "id": 78,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 12,
+      "type": "multiple_choice",
+      "question": "Tạo nên đáp án đúng bằng cách từ điền vào chỗ trống. Theo Hồ Chí Minh “Việt Nam đi lên chủ nghĩa xã hội từ một nước thuộc địa nửa phong kiến […]”?",
+      "options": {
+        "A": "băng qua giai đoạn phát triển tư bản chủ nghĩa",
+        "B": "bỏ qua chế độ tư bản chủ nghĩa",
+        "C": "xuyên qua tư bản chủ nghĩa",
+        "D": "lược qua giai đoạn phát triển tư bản chủ nghĩa"
+      },
+      "answer": "D",
+      "answer_text": "lược qua giai đoạn phát triển tư bản chủ nghĩa"
+    },
+    {
+      "id": 79,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 13,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng. Mục tiêu chính trị: “Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến; Làm cho nước Nam được hoàn toàn độc lập”, được Hồ Chí Minh trình bày trong văn kiện nào?",
+      "options": {
+        "A": "Tuyên ngôn độc lập (1945)",
+        "B": "Lời kêu gọi toàn quốc kháng chiến (1946)",
+        "C": "Chánh cương vắn tắt của Đảng (1930)",
+        "D": "Cả A,B,C đều sai"
+      },
+      "answer": "D",
+      "answer_text": "Cả A,B,C đều sai"
+    },
+    {
+      "id": 80,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 14,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng. Hồ Chí Minh đã viện dẫn luận điểm “Người ta sinh ra tự do và bình đẳng về quyền lợi, và phải luôn luôn được tự do và bình đẳng về quyền lợi”. Luận điểm này là của:",
+      "options": {
+        "A": "Cách mạng Tháng Mười Nga 1917",
+        "B": "Tuyên ngôn nhân quyền và dân quyền của cách mạng Pháp",
+        "C": "Cương lĩnh dân tộc của Lênin",
+        "D": "Cách mạng Tân Hợi ở Trung Quốc"
+      },
+      "answer": "B",
+      "answer_text": "Tuyên ngôn nhân quyền và dân quyền của cách mạng Pháp"
+    },
+    {
+      "id": 81,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 15,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng để hoàn thiện khẳng định của Hồ Chí Minh “Nước độc lập mà dân không hưởng hạnh phúc tự do, thì [...] cũng chẳng có nghĩa lý gì”.",
+      "options": {
+        "A": "độc lập",
+        "B": "tự do",
+        "C": "giải phóng",
+        "D": "Cả A,B,C đều đúng"
+      },
+      "answer": "A",
+      "answer_text": "độc lập"
+    },
+    {
+      "id": 82,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 16,
+      "type": "multiple_choice",
+      "question": "Hoàn tất nhận định của Hồ Chí Minh: “Chỉ có giải phóng giai cấp vô sản thì mới giải phóng được dân tộc, cả hai cuộc giải phóng này chỉ có thể là sự nghiệp của [….]”?",
+      "options": {
+        "A": "Chủ nghĩa dân tộc.",
+        "B": "Chủ nghĩa cộng sản.",
+        "C": "Chủ nghĩa cộng sản và của cách mạng thế giới.",
+        "D": "Cách mạng thế giới."
+      },
+      "answer": "C",
+      "answer_text": "Chủ nghĩa cộng sản và của cách mạng thế giới."
+    },
+    {
+      "id": 83,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 17,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng để hoàn thiện tư tưởng Hồ Chí Minh về độc lập gắn liền với tự do, hạnh phúc cho nhân dân “Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn [......], dân ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn áo mặc, ai cũng được học hành”",
+      "options": null,
+      "answer": "độc lập",
+      "answer_text": "độc lập"
+    },
+    {
+      "id": 84,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 18,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ theo Hồ Chí Minh, mâu thuẫn cơ bản của thời kỳ quá độ lên Chủ nghãi xã hội ở Việt Nam là gì?",
+      "options": {
+        "A": "Mâu thuẫn giữa nghèo đói sau chiến tranh với đòi hỏi nâng cao đời sống nhân dân.",
+        "B": "Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta.",
+        "C": "Mâu thuẫn giữa ổn định xã hội và sự phá hoại của các thế lực thù địch.",
+        "D": "Mâu thuẫn giữa trình độ khoa học kỹ thuật của ta thấp kém và nhu cầu hội nhập kinh tế thế giới."
+      },
+      "answer": "B",
+      "answer_text": "Mâu thuẫn giữa nhu cầu phát triển cao của đất nước theo xu hướng tiến bộ và thực trạng kinh tế - xã hội quá thấp kém của nước ta."
+    },
+    {
+      "id": 85,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 19,
+      "type": "multiple_choice",
+      "question": "Xem xét để tìm ra phướng án đúng. Theo Hồ Chí Minh: Cách mạng giải phóng dân tộc phải được tiến hành bằng:",
+      "options": {
+        "A": "Phương pháp hòa bình",
+        "B": "Phương pháp bạo lực cách mạng",
+        "C": "Phương pháp dân chủ",
+        "D": "Cả ba phán đoán trên đều đúng."
+      },
+      "answer": "B",
+      "answer_text": "Phương pháp bạo lực cách mạng"
+    },
+    {
+      "id": 86,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 20,
+      "type": "multiple_choice",
+      "question": "Chỉ ra phương án đúng. Theo Hồ Chí Minh, vai trò lãnh đạo của giai cấp công nhân trong cách mạng Việt Nam do yếu tố nào quy định?",
+      "options": {
+        "A": "Do kinh nghiệm của phong trào công nhân thế giới",
+        "B": "Do ý muốn của Đảng Cộng sản",
+        "C": "Do ý muốn của giai cấp công nhân",
+        "D": "Do địa vị kinh tế chính trị xã hội khách quan của giai cấp công nhân"
+      },
+      "answer": "D",
+      "answer_text": "Do địa vị kinh tế chính trị xã hội khách quan của giai cấp công nhân"
+    },
+    {
+      "id": 87,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 21,
+      "type": "multiple_choice",
+      "question": "Chọn phương án đúng. Theo Hồ Chí Minh, đặc trưng kinh tế nổi bật nhất của chủ nghĩa xã hội là gì?",
+      "options": {
+        "A": "Khoa học – kỹ thuật",
+        "B": "Sở hữu về của cải",
+        "C": "Cơ cấu công – nông nghiệp hợp lý",
+        "D": "Sở hữu xã hội về tư liệu sản xuất"
+      },
+      "answer": "D",
+      "answer_text": "Sở hữu xã hội về tư liệu sản xuất"
+    },
+    {
+      "id": 88,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng về mối quan hệ giữa độc lập dân tộc và Chủ nghĩa xã hội thì:",
+      "options": {
+        "A": "Độc lập dân tộc là cơ sở, tiền đề để tiến lên Chủ nghĩa xã hội",
+        "B": "Chủ nghĩa xã hội là điều kiện để đảm bảo nền Độc lập dân tộc vững chắc",
+        "C": "Cả A và B đều đúng",
+        "D": "Không có đáp án đúng"
+      },
+      "answer": "C",
+      "answer_text": "Cả A và B đều đúng"
+    },
+    {
+      "id": 89,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 23,
+      "type": "multiple_choice",
+      "question": "Khi xác định về “bước đi” xây dựng CNXH ở Việt Nam, Hồ Chí Minh chỉ rõ “tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội” không có nghĩa là [..…], “đốt cháy giai đoạn”, chủ quan, duy ý chí. mà phải làm vững chắc từng bước, phù hợp với điều kiện thực tế. Hãy chọn phương án đúng điền vào chỗ trống?",
+      "options": {
+        "A": "làm nhanh, làm vội",
+        "B": "làm bừa",
+        "C": "không đếm xỉa gì đến thực trạng nghèo nàn lạc lạc hậu của nước ta.",
+        "D": "làm bừa, làm ẩu"
+      },
+      "answer": "D",
+      "answer_text": "làm bừa, làm ẩu"
+    },
+    {
+      "id": 90,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 24,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội theo quan điểm của Hồ Chí Minh là gì?",
+      "options": {
+        "A": "Phân phối theo lao động",
+        "B": "Làm theo năng lực, hưởng theo nhu cầu.",
+        "C": "Phân phối bình quân cho tất cả mọi người.",
+        "D": "Kết hợp cả A, B và C"
+      },
+      "answer": "B",
+      "answer_text": "Làm theo năng lực, hưởng theo nhu cầu."
+    },
+    {
+      "id": 91,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 25,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng. Theo quan điểm của Hồ Chí Minh về chủ thể xây dựng chủ nghĩa là:",
+      "options": {
+        "A": "Chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng cộng sản",
+        "B": "Xã hội xã hội chủ nghĩa có trình độ phát triển cao về văn hóa và đạo đức, đảm bảo sự công bằng, hợp lý trong các quan hệ xã hội",
+        "C": "Xã hội xã hội chủ nghĩa là xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất",
+        "D": "Xã hội xã hội chủ nghĩa là xã hội do nhân dân làm chủ"
+      },
+      "answer": "A",
+      "answer_text": "Chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng cộng sản"
+    },
+    {
+      "id": 92,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 26,
+      "type": "multiple_choice",
+      "question": "Chọn phương án đúng. Theo Hồ Chí Minh, mục tiêu về kinh tế trong xây dựng của nghĩa xã hội ở Việt Nam là?",
+      "options": {
+        "A": "Phải xây dựng được nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu về chính trị.",
+        "B": "Phải xây dựng nền kinh tế tự cấp tự túc",
+        "C": "Phải xây dựng nền kinh tế tách rời mục tiêu chính trị",
+        "D": "Tất cả các đáp án trên đều đúng"
+      },
+      "answer": "D",
+      "answer_text": "Tất cả các đáp án trên đều đúng"
+    },
+    {
+      "id": 93,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 27,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện câu nói của Hồ Chí Minh trong Tuyên ngôn độc lập “Tất cả các dân tộc trên thế giới đều sinh ra [... ], dân tộc nào cũng có quyền sống, quyền sung sướng và quyền [.... ]”",
+      "options": {
+        "A": "bình đẳng/ bác ái",
+        "B": "sống/ hạnh phúc",
+        "C": "tự do/ hạnh phúc",
+        "D": "bình đẳng/ tự do"
+      },
+      "answer": "D",
+      "answer_text": "bình đẳng/ tự do"
+    },
+    {
+      "id": 94,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 28,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện câu nói trong Thư kêu gọi Tổng khởi nghĩa của Hồ Chí Minh: “Giờ quyết định cho vận mệnh dân tộc ta đã đến. Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự [......] cho ta”",
+      "options": null,
+      "answer": "giải phóng",
+      "answer_text": "giải phóng"
+    },
+    {
+      "id": 95,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 29,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ phương án trả lời đúng. Quan niệm của Hồ Chí Minh về đặc trưng bản chất của chủ nghĩa xã hội ở Việt Nam trên lĩnh vực chính trị: “Chế độ chính trị [.........]”",
+      "options": {
+        "A": "Xã hội chủ nghĩa.",
+        "B": "Dân chủ nhân dân.",
+        "C": "Đảng lãnh đạo.",
+        "D": "do nhân dân làm chủ."
+      },
+      "answer": "A",
+      "answer_text": "Xã hội chủ nghĩa."
+    },
+    {
+      "id": 96,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 30,
+      "type": "multiple_choice",
+      "question": "Suy luận để tìm ra phương án trả lời đúng. Theo Hồ Chí Minh, khi bước vào thời kỳ quá độ lên Chủ nghĩa xã hội, nước ta có đặc điểm lớn nhất là gì?",
+      "options": {
+        "A": "Nước nhà đã độc lập thống nhất.",
+        "B": "Các nước xã hội chủ nghĩa giúp đỡ vất chất và tinh thần",
+        "C": "Nước ta đã có một số cơ sở vất chất của chủ nghĩa tư bản ở miền Nam sau giải phóng.",
+        "D": "Nước ta từ một nước nông nghiệp lạc hậu tiến lên Chủ nghĩa xã hội không kinh qua giai đoạn phát triển tư bản chủ nghĩa."
+      },
+      "answer": "D",
+      "answer_text": "Nước ta từ một nước nông nghiệp lạc hậu tiến lên Chủ nghĩa xã hội không kinh qua giai đoạn phát triển tư bản chủ nghĩa."
+    },
+    {
+      "id": 97,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 31,
+      "type": "multiple_choice",
+      "question": "Phân tích để đưa ra câu trả lời đúng. Theo Hồ Chí Minh, động lực của cách mạng là các giai cấp:",
+      "options": {
+        "A": "Công nhân - Tư sản",
+        "B": "Nông dân - Tiểu tư sản",
+        "C": "Công nhân - Nông dân",
+        "D": "Nông dân - Tư sản"
+      },
+      "answer": "C",
+      "answer_text": "Công nhân - Nông dân"
+    },
+    {
+      "id": 98,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 32,
+      "type": "multiple_choice",
+      "question": "Chỉ ra đáp án đúng cho khẳng định của Hồ Chí Minh: Cách mạng giải phóng dân tộc ở thuộc địa có thể:",
+      "options": {
+        "A": "Giành thắng lợi trước cách mạng vô sản ở chính quốc.",
+        "B": "Phụ thuộc vào cách mạng vô sản ở chính quốc.",
+        "C": "Đi tắt đón đầu so với cách mạng vô sản ở chính quốc.",
+        "D": "Giành thắng lợi sau cách mạng vô sản ở chính quốc."
+      },
+      "answer": "A",
+      "answer_text": "Giành thắng lợi trước cách mạng vô sản ở chính quốc."
+    },
+    {
+      "id": 99,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 33,
+      "type": "multiple_choice",
+      "question": "Khái quát hóa để chỉ ra đáp án đúng. Theo Hồ Chí Minh, mục tiêu về chế độ chính trị trong xây dựng Chủ nghĩa xã hội ở Việt Nam là:",
+      "options": {
+        "A": "Phải xây dựng chế độ quân chủ",
+        "B": "Phải xây dựng chế độ nhân văn",
+        "C": "Phải xây dựng chế độ dân chủ Tư sản",
+        "D": "Phải xây dựng chế độ dân chủ"
+      },
+      "answer": "D",
+      "answer_text": "Phải xây dựng chế độ dân chủ"
+    },
+    {
+      "id": 100,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 34,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc: “Muốn cứu nước và giải phóng dân tộc không có con đường nào khác là con đường [......]”",
+      "options": null,
+      "answer": "cách mạng vô sản",
+      "answer_text": "cách mạng vô sản"
+    },
+    {
+      "id": 101,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 35,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện lời khẳng định của Hồ Chí Minh trong việc khẳng định vai trò của dân “cách mệnh là việc của cả [......] chứ không phải việc của một hai người”",
+      "options": null,
+      "answer": "dân chúng",
+      "answer_text": "dân chúng"
+    },
+    {
+      "id": 102,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 36,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh yêu cầu: “Chúng ta phải thực hiện ngay: Làm cho dân có ăn/ Làm cho dân có mặc/ Làm cho dân có chỗ ở/Làm cho dân được học hành”. Yêu cầu này được người đưa ra trong thời điểm nào?",
+      "options": {
+        "A": "Sau khi Đảng Cộng sản Việt Nam ra đời 1930",
+        "B": "Sau thắng lợi của Cách mạng tháng Tám năm 1945",
+        "C": "Sau chiến thắng Điện Biên Phủ năm 1954",
+        "D": "Sau giải phóng miền Nam 1975"
+      },
+      "answer": "B",
+      "answer_text": "Sau thắng lợi của Cách mạng tháng Tám năm 1945"
+    },
+    {
+      "id": 103,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 37,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ Hồ Chí Minh đứng trên quan điểm nào để giải quyết vấn đề dân tộc?",
+      "options": {
+        "A": "Quan điểm của giai cấp công nhân",
+        "B": "Quan điểm quốc gia dân tộc",
+        "C": "Quan điểm chủng tộc",
+        "D": "Cả B và C"
+      },
+      "answer": "A",
+      "answer_text": "Quan điểm của giai cấp công nhân"
+    },
+    {
+      "id": 104,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 38,
+      "type": "multiple_choice",
+      "question": "Lựa chọn để có đáp án đúng: Theo Hồ Chí Minh, con đường phát triển của dân tộc Việt Nam là:",
+      "options": {
+        "A": "Đi lên chủ nghĩa tư bản.",
+        "B": "Làm tư sản dân quyền cách mạng.",
+        "C": "Thổ địa cách mạng.",
+        "D": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+      },
+      "answer": "D",
+      "answer_text": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+    },
+    {
+      "id": 105,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 39,
+      "type": "fill_in_blank",
+      "question": "Điền từ còn thiếu vào khẳng đinh của Hồ Chí Minh được đưa ra trong Tuyên ngôn độc lập năm 1945 “Toàn thể dân tộc Việt Nam quyết đem tất cả [......] và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy”",
+      "options": null,
+      "answer": "tinh thần",
+      "answer_text": "tinh thần"
+    },
+    {
+      "id": 106,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 40,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện luận điểm của Hồ Chí Minh trong Lời kêu gọi toàn quốc kháng chiến “Không! Chúng ta thà hy sinh tất cả, chứ [......] không chịu mất nước, nhất định không chịu làm nô lệ”",
+      "options": null,
+      "answer": "nhất định",
+      "answer_text": "nhất định"
+    },
+    {
+      "id": 107,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 41,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng. Hồ Chí Minh đã nêu lên một chân lý thời đại, một tuyên ngôn bất hủ “không có gì quý hơn độc lập, tự do” vào thời điểm nào?",
+      "options": {
+        "A": "Tuyên ngôn độc lập 1945",
+        "B": "Chiến thắng Điện Biên Phủ 1954",
+        "C": "Mỹ tiến hành “Chiến tranh cục bộ” năm 1965",
+        "D": "Giải phóng miền Nam 1975"
+      },
+      "answer": "C",
+      "answer_text": "Mỹ tiến hành “Chiến tranh cục bộ” năm 1965"
+    },
+    {
+      "id": 108,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 42,
+      "type": "fill_in_blank",
+      "question": "Điền từ còn thiếu để có luận điểm đúng. Hồ Chí Minh bộc bạch “Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, [......] ai cũng có cơm ăn áo mặc, ai cũng được học hành đầy đủ”",
+      "options": null,
+      "answer": "đồng bào",
+      "answer_text": "đồng bào"
+    },
+    {
+      "id": 109,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 43,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện luận điểm của Hồ Chí Minh trong thư gửi đồng bào Nam Bộ. Hồ Chí Minh viết “Đồng bào Nam bộ là [......] nước Việt Nam, Sông có thể cạn, núi có thể mòn, song chân lý ấy không bao giờ thay đổi”",
+      "options": null,
+      "answer": "dân",
+      "answer_text": "dân"
+    },
+    {
+      "id": 110,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 44,
+      "type": "fill_in_blank",
+      "question": "Điền từ vào lời khẳng định của Hồ Chí Minh được đưa ra vào tháng 2/1958 “Nước Việt Nam là một, [......] Việt Nam là một”",
+      "options": null,
+      "answer": "dân tộc",
+      "answer_text": "dân tộc"
+    },
+    {
+      "id": 111,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 45,
+      "type": "fill_in_blank",
+      "question": "Điền từ còn thiếu để hoàn thiện tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc “Giải phóng dân tộc gắn với giải phóng giai cấp, trong đó giải phóng dân tộc là [......], trên hết”",
+      "options": null,
+      "answer": "trước hết",
+      "answer_text": "trước hết"
+    },
+    {
+      "id": 112,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 46,
+      "type": "multiple_choice",
+      "question": "Thực hiện vấn đề dân tộc trong tư tưởng Hồ Chí minh không phải là vấn đề dân tộc nói chung mà là:",
+      "options": {
+        "A": "Vấn đề dân tộc độc lập.",
+        "B": "Vấn đề dân tộc tự quyết.",
+        "C": "Vấn đề dân tộc thuộc địa.",
+        "D": "Vấn đề chủ nghĩa đế quốc"
+      },
+      "answer": "C",
+      "answer_text": "Vấn đề dân tộc thuộc địa."
+    },
+    {
+      "id": 113,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 47,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện lời khẳng định của Hồ Chí Minh bằng việc lựa chọn câu trả lời đúng cho luận điểm sau “Cái mà tôi cần nhất trên đời là đồng bào tôi được tự do, [....] tôi được độc lập”",
+      "options": {
+        "A": "Dân tộc",
+        "B": "Đất nước",
+        "C": "Tổ quốc",
+        "D": "Nhân dân"
+      },
+      "answer": "C",
+      "answer_text": "Tổ quốc"
+    },
+    {
+      "id": 114,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 48,
+      "type": "multiple_choice",
+      "question": "Cân đối để chỉ ra đáp án đúng nhất: Theo Hồ Chí Minh, đặc trưng nổi bật nhất về chính trị của chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": {
+        "A": "Do Đảng Cộng sản lãnh đạo.",
+        "B": "Thực hiện một nền dân chủ triệt để.",
+        "C": "Mọi người được hưởng các quyền tự do, dân chủ.",
+        "D": "Đó là một chế độ do nhân dân làm chủ, mọi quyền lực trong xã hội đều thuộc về nhân dân."
+      },
+      "answer": "D",
+      "answer_text": "Đó là một chế độ do nhân dân làm chủ, mọi quyền lực trong xã hội đều thuộc về nhân dân."
+    },
+    {
+      "id": 115,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 49,
+      "type": "multiple_choice",
+      "question": "Biện luận để có phương án trả lời đúng nhất. Theo quan điểm Hồ Chí Minh: Lực lượng giải phóng dân tộc gồm:",
+      "options": {
+        "A": "Công nhân, nông dân, trí thức",
+        "B": "Công nhân, tiểu tư sản",
+        "C": "Toàn thể dân tộc",
+        "D": "Công nhân, nông dân"
+      },
+      "answer": "C",
+      "answer_text": "Toàn thể dân tộc"
+    },
+    {
+      "id": 116,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 50,
+      "type": "multiple_choice",
+      "question": "Giải thích quan điểm của Hồ Chí Minh về động lực quan trọng và quyết định nhất để xây dựng Chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": {
+        "A": "Sức mạnh thời đại, của tinh thần đoàn kết quốc tế.",
+        "B": "Sức mạnh của các thành quả khoa học - kỹ thuật thế giới.",
+        "C": "Sức mạnh vật chất và tinh thần của con người, của nhân dân lao động mà nòng cốt là công - nông - trí thức.",
+        "D": "Sức mạnh của trí tuệ nhân tạo"
+      },
+      "answer": "C",
+      "answer_text": "Sức mạnh vật chất và tinh thần của con người, của nhân dân lao động mà nòng cốt là công - nông - trí thức."
+    },
+    {
+      "id": 117,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 51,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Hồ Chí Minh khẳng định “Nhân dân chúng tôi thành thật mong muốn hòa bình. Nhưng nhân dân tôi kiên quyết đấu tranh đến cùng để bảo vệ những quyền thiêng liêng nhất”. Lời khẳng định này được trình bày trong văn kiện lịch sử nào?",
+      "options": {
+        "A": "Cương lĩnh chính trị đầu tiên của Đảng",
+        "B": "Tuyên ngôn độc lập",
+        "C": "Bản Di chúc",
+        "D": "Lời kêu gọi Liên hợp quốc"
+      },
+      "answer": "D",
+      "answer_text": "Lời kêu gọi Liên hợp quốc"
+    },
+    {
+      "id": 118,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 52,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án đúng nhất. Theo Hồ Chí Minh, mục tiêu cao nhất, động lực quyết định nhất của công cuộc xây dựng chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": {
+        "A": "Khoa học - kỹ thuật tiên tiến.",
+        "B": "Khối đại đoàn kết toàn dân tộc bền vững.",
+        "C": "Con người.",
+        "D": "Cả A,B,C đều đúng"
+      },
+      "answer": "C",
+      "answer_text": "Con người."
+    },
+    {
+      "id": 119,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 53,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh đã gửi bản yêu sách đến Hội nghị Vécxây gồm mấy điểm?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "D",
+      "answer_text": "8"
+    },
+    {
+      "id": 120,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 54,
+      "type": "multiple_choice",
+      "question": "Lời hiệu triệu “Không! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ” được Hồ Chí Minh đưa ra trong:",
+      "options": {
+        "A": "Chánh cương vắt tắt của Đảng",
+        "B": "Lời kêu gọi toàn quốc kháng chiến",
+        "C": "Tuyên ngôn độc lập",
+        "D": "Tất cả các đáp án trên đều đúng"
+      },
+      "answer": "B",
+      "answer_text": "Lời kêu gọi toàn quốc kháng chiến"
+    },
+    {
+      "id": 121,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 55,
+      "type": "multiple_choice",
+      "question": "Mục tiêu đấu tranh của cách mạng “Làm cho nước Nam được hoàn toàn độc lập... Thủ tiêu hết các thứ quốc trái... Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo. Bỏ sưu thuế cho dân cày nghèo... Thi hành luật ngày làm 8 giờ” được Hồ Chí Minh đưa ra trong:",
+      "options": {
+        "A": "Chánh cương vắt tắt của Đảng",
+        "B": "Lời kêu gọi toàn quốc kháng chiến",
+        "C": "Tuyên ngôn độc lập",
+        "D": "Không có đáp án nào đúng"
+      },
+      "answer": "A",
+      "answer_text": "Chánh cương vắt tắt của Đảng"
+    },
+    {
+      "id": 122,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 56,
+      "type": "multiple_choice",
+      "question": "“Đồng bào Nam Bộ là dân nước Việt Nam. Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi” được người viết trong Thư gửi đồng bào Nam Bộ năm nào?",
+      "options": {
+        "A": "1930",
+        "B": "1940",
+        "C": "1946",
+        "D": "1954"
+      },
+      "answer": "C",
+      "answer_text": "1946"
+    },
+    {
+      "id": 123,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 57,
+      "type": "multiple_choice",
+      "question": "“Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản” tư tưởng này được Hồ Chí Minh đưa ra vào thời gian nào?",
+      "options": {
+        "A": "6/1911",
+        "B": "3/1919",
+        "C": "12/1919",
+        "D": "7/1920"
+      },
+      "answer": "D",
+      "answer_text": "7/1920"
+    },
+    {
+      "id": 124,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 58,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh đặt vấn đề “Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với các dân tộc bị áp bức và vô sản giai cấp mọi nơi” trong tác phẩm nào?",
+      "options": {
+        "A": "Bản án chế độ thực dân Pháp",
+        "B": "Đường cách mệnh",
+        "C": "Lời kêu gọi toàn quốc kháng chiến",
+        "D": "Tuyên ngôn độc lập"
+      },
+      "answer": "B",
+      "answer_text": "Đường cách mệnh"
+    },
+    {
+      "id": 125,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 59,
+      "type": "multiple_choice",
+      "question": "“Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc” được người đưa ra trong tác phẩm nào?",
+      "options": {
+        "A": "Bản án chế độ thực dân Pháp",
+        "B": "Đường cách mệnh",
+        "C": "Lời kêu gọi toàn quốc kháng chiến",
+        "D": "Tuyên ngôn độc lập"
+      },
+      "answer": "C",
+      "answer_text": "Lời kêu gọi toàn quốc kháng chiến"
+    },
+    {
+      "id": 126,
+      "chapter": 3,
+      "chapter_title": "Chương 3: Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+      "question_number": 60,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh viết “Chủ nghĩa Tư bản là một con đỉa có một cái vòi bám vào giai cấp vô sản ở chính quốc à một cái vòi khác bám vào giai cấp vô sản ở thuộc địa” trong tác phẩm Bản án chế độ thực dân Pháp vào năm nào?",
+      "options": {
+        "A": "1925",
+        "B": "1927",
+        "C": "1930",
+        "D": "1945"
+      },
+      "answer": "A",
+      "answer_text": "1925"
+    },
+    {
+      "id": 127,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 1,
+      "type": "multiple_choice",
+      "question": "Chọn từ thích hợp điền vào chỗ trống. Theo Hồ Chí Minh: “Muôn việc thành công hay thất bại là do cán bộ tốt hay […]”",
+      "options": {
+        "A": "Xấu",
+        "B": "Kém",
+        "C": "Yếu",
+        "D": "Không tốt"
+      },
+      "answer": "B",
+      "answer_text": "Kém"
+    },
+    {
+      "id": 128,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 2,
+      "type": "multiple_choice",
+      "question": "Khái niệm tư tưởng Hồ Chí Minh được Đảng ta chính thức sử dụng từ khi nào?",
+      "options": {
+        "A": "Từ năm 1945",
+        "B": "Năm 1975",
+        "C": "Từ năm 1986",
+        "D": "Tháng 6 - 1991"
+      },
+      "answer": "D",
+      "answer_text": "Tháng 6 - 1991"
+    },
+    {
+      "id": 129,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 3,
+      "type": "true_false",
+      "question": "Theo Hồ Chí Minh, Đảng đại diện cho lợi ích của toàn dân tộc, đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 130,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 4,
+      "type": "true_false",
+      "question": "Theo Hồ Chí Minh, nguyên tắc trong hoạt động của Đảng là phải tự phê bình và phê bình, đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 131,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 5,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng. Theo tư tưởng Hồ Chí Minh là: Đảng không chỉ nắm vững và thực hiện tốt quan điểm, đường lối của Đảng, mà còn phải [ …]?",
+      "options": {
+        "A": "Có đạo đức cách mạng",
+        "B": "Biết tuyên truyền, vận động quần chúng đi theo Đảng",
+        "C": "Tận tâm, tận lực phụng sự nhân dân",
+        "D": "Làm cho dân tin, dân phục"
+      },
+      "answer": "B",
+      "answer_text": "Biết tuyên truyền, vận động quần chúng đi theo Đảng"
+    },
+    {
+      "id": 132,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 6,
+      "type": "true_false",
+      "question": "Đề cập nội dung công tác xây dựng Đảng về chính trị. Theo Hồ Chí Minh, vấn đề cốt tử trong sự tồn tại và phát triển của Đảng là đường lối chính trị. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 133,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 7,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Theo tư tưởng Hồ Chí Minh: Nhà nước Việt Nam [….]",
+      "options": {
+        "A": "mang bản chất giai cấp công nhân",
+        "B": "mang tính dân tộc",
+        "C": "tính nhân dân sâu sắc",
+        "D": "có sự thống nhất bản chất giai cấp công nhân với tính nhân dân và tính dân tộc"
+      },
+      "answer": "D",
+      "answer_text": "có sự thống nhất bản chất giai cấp công nhân với tính nhân dân và tính dân tộc"
+    },
+    {
+      "id": 134,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 8,
+      "type": "multiple_choice",
+      "question": "Chọn phương án đúng. Cuộc Tổng tuyển cử đầu tiên của nước Việt Nam dân chủ cộng hòa được tiến hành vào ngày, tháng, năm nào?",
+      "options": {
+        "A": "Ngày 1 tháng 6 năm 1946",
+        "B": "Ngày 2 tháng 3 năm 1946",
+        "C": "Ngày 6 tháng 1 năm 1946",
+        "D": "Ngày 19 tháng 12 năm 1946"
+      },
+      "answer": "C",
+      "answer_text": "Ngày 6 tháng 1 năm 1946"
+    },
+    {
+      "id": 135,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 9,
+      "type": "true_false",
+      "question": "Theo quan điểm của Hồ chí Minh, dân chủ đích thực bao giờ cũng đi liền với kỷ cương, phép nước. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 136,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 10,
+      "type": "multiple_choice",
+      "question": "Chỉ ra phương án trả lời đúng nhất. Quan điểm nhất quán của Hồ Chí Minh về xây dựng một Nhà nước mới ở Việt Nam là một Nhà nước như thế nào?",
+      "options": {
+        "A": "Do nông dân lao động làm chủ",
+        "B": "Do nhân dân lao động làm chủ",
+        "C": "Do công - nông - trí thức làm chủ",
+        "D": "Do công nhân và nông dân làm chủ"
+      },
+      "answer": "B",
+      "answer_text": "Do nhân dân lao động làm chủ"
+    },
+    {
+      "id": 137,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 11,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Luận điểm “Trong Đảng thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình là cách tốt nhất để củng cố sự đoàn kết và thống nhất trong Đảng” được Hồ Chí Minh viết trong tác phẩm nào?",
+      "options": {
+        "A": "Di chúc",
+        "B": "Đường cách mệnh",
+        "C": "Nhật ký trong tù",
+        "D": "Lời kêu gọi toàn quốc kháng chiến"
+      },
+      "answer": "A",
+      "answer_text": "Di chúc"
+    },
+    {
+      "id": 138,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 12,
+      "type": "true_false",
+      "question": "Theo Hồ Chí Minh, đoàn kết trong Đảng là điều kiện để xây dựng khối đại đoàn kết toàn dân tộc. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 139,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 13,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Hồ Chí Minh khẳng định “như người cầm lái” cho con thuyền cách mạng là khẳng định về vai trò của:",
+      "options": {
+        "A": "Nhà nước pháp quyền",
+        "B": "Đảng Cộng sản",
+        "C": "Mặt trận Tổ quốc",
+        "D": "Nhân dân"
+      },
+      "answer": "B",
+      "answer_text": "Đảng Cộng sản"
+    },
+    {
+      "id": 140,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 14,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng vào quan điểm của Hồ Chí Minh: Đảng phải “sẵn sàng vui vẻ làm trâu ngựa, làm tôi tớ trung thành của [......]",
+      "options": null,
+      "answer": "nhân dân",
+      "answer_text": "nhân dân"
+    },
+    {
+      "id": 141,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 15,
+      "type": "multiple_choice",
+      "question": "Chọn phương án đúng để điền vào chỗ trống: Quan điểm xây dựng Nhà nước của Hồ Chí Minh không những kế thừa mà còn phát triển học thuyết Mác - Lênin về [....]",
+      "options": {
+        "A": "Nhà nước xã hội chủ nghĩa",
+        "B": "Nhà nước vô sản",
+        "C": "Nhà nước dân chủ nhân dân",
+        "D": "Nhà nước cách mạng"
+      },
+      "answer": "D",
+      "answer_text": "Nhà nước cách mạng"
+    },
+    {
+      "id": 142,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 16,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng điền vào câu sau: \"Nhà nước vì dân là một Nhà nước lấy lợi ích chính đáng của nhân dân làm [......], tất cả đều vì lợi ích của nhân dân, ngoài ra không có bất cứ một lợi ích nào khác\".",
+      "options": null,
+      "answer": "mục tiêu",
+      "answer_text": "mục tiêu"
+    },
+    {
+      "id": 143,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 17,
+      "type": "multiple_choice",
+      "question": "Chỉ ra đáp án đúng. Trong di sản tư tưởng Hồ Chí Minh, thuật ngữ nào phản ánh rõ nhất, chính xác nhất vai trò lãnh đạo của Đảng Cộng sản Việt Nam trong quá trình cải tạo xã hội cũ, xây dựng chế độ xã hội xã hội chủ nghĩa?",
+      "options": {
+        "A": "Đảng nắm quyền",
+        "B": "Đảng cầm quyền",
+        "C": "Đảng lãnh đạo chính quyền",
+        "D": "Đảng vô sản kiểu mới"
+      },
+      "answer": "B",
+      "answer_text": "Đảng cầm quyền"
+    },
+    {
+      "id": 144,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 18,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng. Một Nhà nước có hiệu lực pháp lý mạnh mẽ được Hồ Chí Minh chú ý xây dựng, trước hết là một Nhà nước như thế nào?",
+      "options": {
+        "A": "Do nhân dân bầu ra",
+        "B": "Do cử tri bầu ra",
+        "C": "Do Quốc hội bầu ra",
+        "D": "Hợp pháp, hợp hiến"
+      },
+      "answer": "D",
+      "answer_text": "Hợp pháp, hợp hiến"
+    },
+    {
+      "id": 145,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 19,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Theo Hồ Chí Minh, bệnh nào là bệnh gốc sinh ra các bệnh tham ô, lãng phí?",
+      "options": {
+        "A": "Bệnh đặc quyền, đặc lợi",
+        "B": "Bệnh tư túng, chia rẽ, kiêu ngạo",
+        "C": "Bệnh cậy quyền, cậy thế",
+        "D": "Bệnh quan liêu"
+      },
+      "answer": "D",
+      "answer_text": "Bệnh quan liêu"
+    },
+    {
+      "id": 146,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 20,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng điền vào mệnh đề sau: “Trong việc thực thi Hiến pháp và pháp luật, Hồ Chí Minh bao giờ cũng chú ý bảo đảm tính [......] và hiệu lực của chúng”.",
+      "options": null,
+      "answer": "nghiêm minh",
+      "answer_text": "nghiêm minh"
+    },
+    {
+      "id": 147,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 21,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng điền vào câu sau: “Trong việc chú trọng đưa pháp luật vào cuộc sống, Hồ Chí Minh bao giờ cũng đòi hỏi mọi người phải [......] và tuyệt đối chấp hành pháp luật, bất kể người đó giữ cương vị nào”.",
+      "options": null,
+      "answer": "hiểu",
+      "answer_text": "hiểu"
+    },
+    {
+      "id": 148,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 22,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng, phát triển quan điểm của chủ nghĩa Mác -Lênin về nội dung công tác xây dựng Đảng, nội dung nào được Hồ Chí Minh đặc biệt quan tâm nhất?",
+      "options": {
+        "A": "Xây dựng Đảng về tư tưởng lý luận",
+        "B": "Xây dựng Đảng về chính trị",
+        "C": "Xây dựng Đảng về công tác cán bộ",
+        "D": "Xây dựng Đảng về đạo đức"
+      },
+      "answer": "D",
+      "answer_text": "Xây dựng Đảng về đạo đức"
+    },
+    {
+      "id": 149,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 23,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng. Điểm đặc sắc nhất trong tư tưởng Hồ Chí Minh về nhà nước pháp quyền là gì?",
+      "options": {
+        "A": "Đề cao đạo đức trong quản lý xã hội",
+        "B": "Đảm bảo tính nghiêm minh và hiệu lực của pháp luật",
+        "C": "Coi trọng luật pháp trong quản lý xã hội",
+        "D": "Kết hợp nhuần nhuyễn cả pháp luật và đạo đức trong quản lý xã hội"
+      },
+      "answer": "D",
+      "answer_text": "Kết hợp nhuần nhuyễn cả pháp luật và đạo đức trong quản lý xã hội"
+    },
+    {
+      "id": 150,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 24,
+      "type": "multiple_choice",
+      "question": "Lựa chọn câu trả lời đúng nhất. Trong quá trình rèn luyện Đảng ta, Hồ Chí Minh luôn chú trọng vấn đề gì?",
+      "options": {
+        "A": "Tính thống nhất giữa yếu tố giai cấp và yếu tố dân tộc",
+        "B": "Phải mật thiết với quần chúng",
+        "C": "Đập tan mọi luận điệu sai trái, xuyên tạc lịch sử",
+        "D": "Phát huy vai trò của Mặt trận dân tộc thống nhất"
+      },
+      "answer": "A",
+      "answer_text": "Tính thống nhất giữa yếu tố giai cấp và yếu tố dân tộc"
+    },
+    {
+      "id": 151,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 25,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Theo Hồ Chí Minh, quan hệ biện chứng giữa Đảng với dân chỉ có thể trở thành hiện thực khi nào?",
+      "options": {
+        "A": "Khi Đảng cầm quyền",
+        "B": "Khi Đảng hoạt động tổ chức, vận động quần chúng",
+        "C": "Đảng lãnh đạo nhà nước một cách hoàn thiện",
+        "D": "Cán bộ, đảng viên còn là người đầy tớ trung thành của nhân dân"
+      },
+      "answer": "D",
+      "answer_text": "Cán bộ, đảng viên còn là người đầy tớ trung thành của nhân dân"
+    },
+    {
+      "id": 152,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 26,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng vào khẳng định sau. Khi nhấn mạnh về vai trò của Đảng Cộng sản Việt Nam, Hồ Chí Minh viết: “Đảng có vững cách mạng mới thành công, cũng như người [......] có vững thuyền mới chạy”",
+      "options": null,
+      "answer": "cầm lái",
+      "answer_text": "cầm lái"
+    },
+    {
+      "id": 153,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 27,
+      "type": "fill_in_blank",
+      "question": "Điền từ còn thiếu vào luận điểm: “Đảng muốn vững thì phải có chủ nghĩa làm cốt, trong Đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có [......], tàu không có bàn chỉ nam”",
+      "options": null,
+      "answer": "trí khôn",
+      "answer_text": "trí khôn"
+    },
+    {
+      "id": 154,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 28,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng điền vào chỗ trống câu sau: “Làm tốt nghĩa vụ [......] cũng tức là thực hiện nghĩa vụ của mình đối với Nhà nước, biết thực hành dân chủ”.",
+      "options": null,
+      "answer": "công dân",
+      "answer_text": "công dân"
+    },
+    {
+      "id": 155,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 29,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng điền vào chỗ trống. Theo Hồ Chí Minh thì “Học để làm việc, [......], làm cán bộ”?",
+      "options": null,
+      "answer": "làm người",
+      "answer_text": "làm người"
+    },
+    {
+      "id": 156,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 30,
+      "type": "multiple_choice",
+      "question": "Quan điểm nhất quán của Hồ Chí Minh khi đề cập về bản chất giai cấp của Đảng là?",
+      "options": {
+        "A": "Đảng không có mục đích tự thân",
+        "B": "Ngoài lợi ích của giai cấp công nhân, của nhân dân lao động, của toàn dân tộc, Đảng không có lợi ích nào khác",
+        "C": "Đảng ta mang bản chất giai cấp công nhân",
+        "D": "Đảng ta là Đảng của giai cấp, đồng thời cũng là của dân tộc"
+      },
+      "answer": "C",
+      "answer_text": "Đảng ta mang bản chất giai cấp công nhân"
+    },
+    {
+      "id": 157,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 31,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng để hoàn thiện nội dung Điều số 9 được Hồ Chí Minh nêu trong tác phẩm Sửa đổi lề lối làm việc “[......] phải lựa chọn những người rất trung thành và rất hăng hái, đoàn kết họ thành nhóm trung kiên lãnh đạo”",
+      "options": null,
+      "answer": "Đảng",
+      "answer_text": "Đảng"
+    },
+    {
+      "id": 158,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 32,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện nội dung được Hồ Chí Minh viết trong Di chúc “Đoàn kết là một truyền thống cực kỳ quý bấu của Đảng và của dân tộc ta. Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn [......] của mắt mình”",
+      "options": null,
+      "answer": "con người",
+      "answer_text": "con người"
+    },
+    {
+      "id": 159,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 33,
+      "type": "multiple_choice",
+      "question": "Phân tích để chọn phương án trả lời đúng nhất. Trong các nguyên tắc tổ chức sinh hoạt đảng, Hồ Chí Minh nhấn mạnh nguyên tắc nào là cơ bản?",
+      "options": {
+        "A": "Tập thể lãnh đạo, cá nhân phụ trách",
+        "B": "Tự phê bình và phê bình",
+        "C": "Kỷ luật nghiêm minh, tự giác; đoàn kết thống nhất trong Đảng",
+        "D": "Tập trung dân chủ"
+      },
+      "answer": "D",
+      "answer_text": "Tập trung dân chủ"
+    },
+    {
+      "id": 160,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 34,
+      "type": "multiple_choice",
+      "question": "Liên hệ để lựa chọn đáp án đúng nhất, phong trào yêu nước của trí thức Việt Nam đầu thế kỷ XX có vai trò?",
+      "options": {
+        "A": "Là yếu tố quyết định của cách mạng",
+        "B": "Là lực lượng trí tuệ, sáng tạo của cách mạng",
+        "C": "Là “ngòi nổ” cho các phong trào yêu nước",
+        "D": "Là lực lượng ưu tú của cách mạng"
+      },
+      "answer": "C",
+      "answer_text": "Là “ngòi nổ” cho các phong trào yêu nước"
+    },
+    {
+      "id": 161,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 35,
+      "type": "multiple_choice",
+      "question": "Phân tích để tìm ra câu trả lời đúng. Theo Hồ Chí Minh, công tác gốc của Đảng là gì?",
+      "options": {
+        "A": "Công tác tư tưởng chính trị",
+        "B": "Công tác lý luận",
+        "C": "Công tác cán bộ",
+        "D": "Công tác tổ chức sinh hoạt Đảng"
+      },
+      "answer": "C",
+      "answer_text": "Công tác cán bộ"
+    },
+    {
+      "id": 162,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 36,
+      "type": "multiple_choice",
+      "question": "Phát triển nội dung tư tưởng Hồ Chí Minh để tìm ra phương án trả lời đúng nhất. Theo Hồ Chí Minh, điều kiện tiên quyết để Đảng lãnh đạo nhân dân là:",
+      "options": {
+        "A": "Đảng phải được dân tin, dân yêu",
+        "B": "Đảng phải gần dân, hiểu dân, nghe dân",
+        "C": "Quyền lực của nhân dân đặt ở vị trí cao nhất",
+        "D": "Đảng phải có tư cách, phẩm chất, năng lực cần thiết"
+      },
+      "answer": "C",
+      "answer_text": "Quyền lực của nhân dân đặt ở vị trí cao nhất"
+    },
+    {
+      "id": 163,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 37,
+      "type": "multiple_choice",
+      "question": "Khẳng định “như người cầm lái” là quan điểm của Hồ Chí Minh về vai trò của:",
+      "options": {
+        "A": "Giai cấp công nhân",
+        "B": "Nhà nước",
+        "C": "Mặt trận Tổ quốc",
+        "D": "Đảng Cộng sản"
+      },
+      "answer": "D",
+      "answer_text": "Đảng Cộng sản"
+    },
+    {
+      "id": 164,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 38,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng. Hồ Chí Minh nhận định: “Sự ra đời của Đảng Cộng sản Việt Nam là sự kết quả của sự kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và [....]”",
+      "options": {
+        "A": "Phong trào nông dân",
+        "B": "Phong trào yêu nước",
+        "C": "Phong trào trí thức",
+        "D": "Cả 3 đáp án trên"
+      },
+      "answer": "B",
+      "answer_text": "Phong trào yêu nước"
+    },
+    {
+      "id": 165,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 39,
+      "type": "multiple_choice",
+      "question": "Hội Việt Nam cách mạng Thanh niên do ai lập ra?",
+      "options": {
+        "A": "Hồ Chí Minh",
+        "B": "Trần Phú",
+        "C": "Lê Hồng Phong",
+        "D": "Hà Huy Tập"
+      },
+      "answer": "A",
+      "answer_text": "Hồ Chí Minh"
+    },
+    {
+      "id": 166,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 40,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh khẳng định “Đảng ta là đạo đức, là văn minh” tư tưởng này được người đưa ra vào dịp nào?",
+      "options": {
+        "A": "Hội nghị thành lập Đảng (1930)",
+        "B": "Đọc Tuyên ngôn độc lập (1945)",
+        "C": "Lời kêu gọi toàn quốc kháng chiến (1946)",
+        "D": "Lễ ký niệm 30 năm thành lập Đảng (1960)"
+      },
+      "answer": "D",
+      "answer_text": "Lễ ký niệm 30 năm thành lập Đảng (1960)"
+    },
+    {
+      "id": 167,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 41,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh: tự sửa chữa là việc làm thường xuyên, “như mỗi ngày phải rửa mặt” là nguyên tắc nào trong hoạt động của Đảng?",
+      "options": {
+        "A": "Tập trung dân chủ",
+        "B": "Tự phê bình và phê bình",
+        "C": "Kỷ luật nghiêm minh, tự giác",
+        "D": "Không có đáp án nào đúng"
+      },
+      "answer": "B",
+      "answer_text": "Tự phê bình và phê bình"
+    },
+    {
+      "id": 168,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 42,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh thì Nhà nước ta mang bản chất của giai cấp nào?",
+      "options": {
+        "A": "Tư sản",
+        "B": "Địa chủ, phong kiến",
+        "C": "Nông dân",
+        "D": "Vô sản"
+      },
+      "answer": "D",
+      "answer_text": "Vô sản"
+    },
+    {
+      "id": 169,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 43,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh khẳng định “Trong Nhà nước Việt Nam dân chủ cộng hòa của chúng ta, tất cả mọi quyền lực đều là của nhân dân” thể hiện quan điểm về nhà nước:",
+      "options": {
+        "A": "Nhà nước của nhân dân",
+        "B": "Nhà nước do nhân dân",
+        "C": "Nhà nước vì nhân dân",
+        "D": "Nhà nước pháp quyền xã hội chủ nghĩa"
+      },
+      "answer": "A",
+      "answer_text": "Nhà nước của nhân dân"
+    },
+    {
+      "id": 170,
+      "chapter": 4,
+      "chapter_title": "Chương 4: Tư tưởng Hồ Chí Minh về Đảng Cộng sản và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+      "question_number": 44,
+      "type": "multiple_choice",
+      "question": "Bản Hiến pháp đầu tiên của nước ta ra đời vào năm nào?",
+      "options": {
+        "A": "1930",
+        "B": "1945",
+        "C": "1946",
+        "D": "1954"
+      },
+      "answer": "C",
+      "answer_text": "1946"
+    },
+    {
+      "id": 171,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 1,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng nhất. Trong tư tưởng Hồ Chí Minh đại đoàn kết dân tộc được xác định là:",
+      "options": {
+        "A": "Phụng sự Tổ quốc",
+        "B": "Nhiệm vụ hàng đầu của Đảng",
+        "C": "Xây dựng thực lực cách mạng",
+        "D": "Tập hợp quần chúng, tạo thực lực cho cách mạng."
+      },
+      "answer": "B",
+      "answer_text": "Nhiệm vụ hàng đầu của Đảng"
+    },
+    {
+      "id": 172,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 2,
+      "type": "multiple_choice",
+      "question": "Khái niệm “Dân” trong tư tưởng Hồ Chí Minh chỉ:",
+      "options": {
+        "A": "Mọi người dân nước Việt",
+        "B": "Mỗi một người con rồng cháu tiên",
+        "C": "Cả A, B đều sai",
+        "D": "Cả A, B đều đúng"
+      },
+      "answer": "D",
+      "answer_text": "Cả A, B đều đúng"
+    },
+    {
+      "id": 173,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 3,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời chính xác nhất. Theo tư tưởng Hồ Chí Minh, những thành phần nào sau đây không phải đối tượng tập hợp đoàn kết:",
+      "options": {
+        "A": "Việt kiều",
+        "B": "Việt gian",
+        "C": "Việt Minh",
+        "D": "Người nước ngoài ở Việt Nam"
+      },
+      "answer": "B",
+      "answer_text": "Việt gian"
+    },
+    {
+      "id": 174,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 4,
+      "type": "multiple_choice",
+      "question": "Chỉ ra câu trả lời đúng nhất. Mặt trận dân tộc thống nhất được xây dựng trên nền tảng:",
+      "options": {
+        "A": "Khối liên minh công – nông – binh",
+        "B": "Khối liên minh công – nông – trí thức",
+        "C": "Khối liên minh công – nông – doanh nhân",
+        "D": "Khối liên minh công – nông – trí thức – doanh nhân – binh lính"
+      },
+      "answer": "B",
+      "answer_text": "Khối liên minh công – nông – trí thức"
+    },
+    {
+      "id": 175,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 5,
+      "type": "multiple_choice",
+      "question": "Làm rõ tư tưởng Hồ Chí Minh về đại đoàn kết. Theo Hồ Chí Minh đại đoàn kết là công việc của:",
+      "options": {
+        "A": "Liên minh công - nông – trí",
+        "B": "Toàn Đảng, toàn quân",
+        "C": "Toàn dân tộc",
+        "D": "Cả A,B đều đúng."
+      },
+      "answer": "C",
+      "answer_text": "Toàn dân tộc"
+    },
+    {
+      "id": 176,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 6,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện nội dung tư tưởng của Hồ Chí Minh: “Mặt trận [....] vẫn là một trong những lực lượng to lớn của cách mạng Việt Nam”",
+      "options": {
+        "A": "dân tộc thống nhất",
+        "B": "Tổ quốc Việt Nam",
+        "C": "dân tộc giải phóng.",
+        "D": "dân tộc dân chủ nhân dân"
+      },
+      "answer": "A",
+      "answer_text": "dân tộc thống nhất"
+    },
+    {
+      "id": 177,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 7,
+      "type": "true_false",
+      "question": "Nguyên tắc hoạt động quan trọng nhất của Mặt trận là Hiệp thương dân chủ. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 178,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 8,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng trong tuyên bố của Hồ Chí Minh: Mục đích của Đảng Lao động Việt Nam có thể gồm trong 8 chữ là:",
+      "options": {
+        "A": "Đoàn kết dân tộc, giải phóng đất nước.",
+        "B": "Đoàn kết nhân dân, đánh thực dân Pháp.",
+        "C": "Đoàn kết toàn dân, xã hội chủ nghĩa.",
+        "D": "Đoàn kết toàn dân, phụng sự Tổ quốc."
+      },
+      "answer": "D",
+      "answer_text": "Đoàn kết toàn dân, phụng sự Tổ quốc."
+    },
+    {
+      "id": 179,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 9,
+      "type": "true_false",
+      "question": "Hồ Chí Minh quan niệm: Mặt trận dân tộc thống nhất là nơi quy tụ mọi tổ chức, cá nhân trong và ngoài nước. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 180,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 10,
+      "type": "true_false",
+      "question": "Hồ Chí Minh cho rằng: Có hai nguyên tắc xây dựng khối đoàn kết quốc tế. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 181,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 11,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng. Tư tưởng Hồ Chí Minh trong quan hệ giữa các Đảng cộng sản, công nhân quốc tế “Các đảng dù lớn nhỏ đều [.....], đồng thời đoàn kết nhất trí giúp đỡ lẫn nhau”",
+      "options": {
+        "A": "độc lập và tự do",
+        "B": "độc lập và bình đẳng",
+        "C": "văn minh và lịch sự",
+        "D": "nhân văn và dân chủ"
+      },
+      "answer": "B",
+      "answer_text": "độc lập và bình đẳng"
+    },
+    {
+      "id": 182,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 12,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng để điền vào chỗ trống: Theo quan điểm của Hồ Chí Minh về chính sách đối ngoại của Việt Nam là “làm bạn với [.....] và không gây thù oán với một ai”?",
+      "options": {
+        "A": "các nước lớn",
+        "B": "các nước Tư bản chủ nghĩa",
+        "C": "các nước xã hội chủ nghĩa",
+        "D": "tất cả mọi nước dân chủ"
+      },
+      "answer": "D",
+      "answer_text": "tất cả mọi nước dân chủ"
+    },
+    {
+      "id": 183,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 13,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Chính sách Mặt trận của Đảng và Hồ Chí Minh đặt ra nhằm:",
+      "options": {
+        "A": "Xây dựng khối liên minh công – nông.",
+        "B": "Xây dựng đất nước.",
+        "C": "Thực hiện đoàn kết dân tộc.",
+        "D": "Phát triển tổ chức Mặt trận."
+      },
+      "answer": "C",
+      "answer_text": "Thực hiện đoàn kết dân tộc."
+    },
+    {
+      "id": 184,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 14,
+      "type": "multiple_choice",
+      "question": "Chỉ ra câu trả lời chính xác. Theo Hồ Chí Minh để thực hiện đoàn kết cần:",
+      "options": {
+        "A": "Hướng đến tương lai",
+        "B": "Xóa bỏ hết mọi thành kiến",
+        "C": "Quan tâm đến sự tiến bộ",
+        "D": "Có cùng lợi ích."
+      },
+      "answer": "B",
+      "answer_text": "Xóa bỏ hết mọi thành kiến"
+    },
+    {
+      "id": 185,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 15,
+      "type": "multiple_choice",
+      "question": "Lựa chọn và tìm ra câu trả lời đúng. Theo Hồ Chí Minh dân tộc chỉ có sức mạnh to lớn khi:",
+      "options": {
+        "A": "Có cơ sở vật chất hùng mạnh",
+        "B": "Có đường lối lãnh đạo đúng đắn",
+        "C": "Có tinh thần yêu nước quật cường",
+        "D": "Tổ chức thành một khối vững chắc"
+      },
+      "answer": "D",
+      "answer_text": "Tổ chức thành một khối vững chắc"
+    },
+    {
+      "id": 186,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 16,
+      "type": "multiple_choice",
+      "question": "Chỉ rõ đâu là đáp án đúng. Trong tư tưởng Hồ Chí Minh về quyền lãnh đạo của Đảng đối với Mặt trận:",
+      "options": {
+        "A": "Do Đảng tự phong cho mình.",
+        "B": "Do yêu cầu của thời cuộc.",
+        "C": "Được quốc tế thừa nhận.",
+        "D": "Được nhân dân thừa nhận."
+      },
+      "answer": "D",
+      "answer_text": "Được nhân dân thừa nhận."
+    },
+    {
+      "id": 187,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 17,
+      "type": "multiple_choice",
+      "question": "Theo tư tưởng Hồ Chí Minh vì sao phải khoan dung độ lượng với con người?",
+      "options": {
+        "A": "Vì lợi ích cách mạng",
+        "B": "Tình đồng loại",
+        "C": "Vì lợi ích bản thân",
+        "D": "Vì thương hại"
+      },
+      "answer": "A",
+      "answer_text": "Vì lợi ích cách mạng"
+    },
+    {
+      "id": 188,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 18,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh, để tranh thủ sự giúp đỡ của các nước xã hội chủ nghĩa, cần coi trọng các nhân tố?",
+      "options": {
+        "A": "Có đường lối độc lập tự chủ là chính",
+        "B": "Dựa vào nguồn lực ngoại sinh là chính",
+        "C": "Tự lực cánh sinh, dựa vào sức mình là chính",
+        "D": "Cả A, B, C"
+      },
+      "answer": "C",
+      "answer_text": "Tự lực cánh sinh, dựa vào sức mình là chính"
+    },
+    {
+      "id": 189,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 19,
+      "type": "multiple_choice",
+      "question": "Lựa chọn đáp án đúng. Theo tư tưởng Hồ Chí Minh: Để lãnh đạo Mặt trận, Đảng phải có:",
+      "options": {
+        "A": "Chính sách đúng đắn",
+        "B": "Tâm huyết",
+        "C": "Thường xuyên nắm tình hình hoạt động của Mặt trận",
+        "D": "Quan tâm giải quyết những quyền lợi chính đáng của Mặt trận"
+      },
+      "answer": "A",
+      "answer_text": "Chính sách đúng đắn"
+    },
+    {
+      "id": 190,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 20,
+      "type": "multiple_choice",
+      "question": "Trong tư tưởng Hồ Chí Minh về đại đoàn kết: Đoàn kết chỉ có thể thực hiện khi:",
+      "options": {
+        "A": "Có chung một mục đích, một số phận",
+        "B": "Có chung một lý tưởng",
+        "C": "Có chung lợi ích",
+        "D": "Có chung nguyện vọng"
+      },
+      "answer": "A",
+      "answer_text": "Có chung một mục đích, một số phận"
+    },
+    {
+      "id": 191,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 21,
+      "type": "fill_in_blank",
+      "question": "Điền từ còn thiếu vào nội dung trong tư tưởng Hồ Chí Minh: “Lực lượng chủ yếu trong khối đoàn kết dân tộc là [......], cho nên liên minh công nông là nền tảng của mặt trận dân tộc thống nhất”",
+      "options": null,
+      "answer": "công nông",
+      "answer_text": "công nông"
+    },
+    {
+      "id": 192,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 22,
+      "type": "multiple_choice",
+      "question": "Chỉ ra vai trò của Đảng Cộng sản Việt Nam đối với Mặt trận:",
+      "options": {
+        "A": "Đảng Cộng sản Việt Nam vừa là một thành viên lớn của Mặt trận, vừa là lực lượng lãnh đạo Mặt trận.",
+        "B": "Đảng Cộng sản Việt Nam vừa là một thành viên của Mặt trận, vừa là lực lượng lãnh đạo Mặt trận.",
+        "C": "Đảng Cộng sản Việt Nam vừa là hạt nhân của Mặt trận, vừa là lực lượng chính của Mặt trận.",
+        "D": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo, chi phối mọi hoạt động của Mặt trận."
+      },
+      "answer": "B",
+      "answer_text": "Đảng Cộng sản Việt Nam vừa là một thành viên của Mặt trận, vừa là lực lượng lãnh đạo Mặt trận."
+    },
+    {
+      "id": 193,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 23,
+      "type": "fill_in_blank",
+      "question": "Hoàn thiện bằng cách điền từ đúng và nội dung tư tưởng của Hồ Chí Minh: “[......] thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí”",
+      "options": null,
+      "answer": "đoàn kết",
+      "answer_text": "đoàn kết"
+    },
+    {
+      "id": 194,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 24,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng vào mệnh đề sau “Lực lượng chủ yếu trong khối đoàn kết dân tộc là công nông, cho nên liên minh công nông là nền tảng của [......] thống nhất”",
+      "options": null,
+      "answer": "mặt trận dân tộc",
+      "answer_text": "mặt trận dân tộc"
+    },
+    {
+      "id": 195,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 25,
+      "type": "multiple_choice",
+      "question": "Phân tích để tìm phương án trả lời đúng. Theo Hồ Chí Minh, lợi ích cơ bản của mỗi bộ phận, mỗi người được thực hiện khi:",
+      "options": {
+        "A": "Lợi ích của cộng đồng được đảm bảo.",
+        "B": "Lợi ích tối cao của dân tộc, đất nước và nhân loại được đảm bảo.",
+        "C": "Lợi ích tối cao của dân tộc được đảm bảo.",
+        "D": "Lợi ích của toàn xã hội được đảm bảo."
+      },
+      "answer": "C",
+      "answer_text": "Lợi ích tối cao của dân tộc được đảm bảo."
+    },
+    {
+      "id": 196,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 26,
+      "type": "multiple_choice",
+      "question": "Đảng khẳng định “Đại đoàn kết dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc” được trình bày trong Đại hội đại biểu toàn quốc lần thứ mấy của Đảng?",
+      "options": {
+        "A": "Lần thứ VI",
+        "B": "Lần thứ X",
+        "C": "Lần thứ XII",
+        "D": "Lần thứ XIII"
+      },
+      "answer": "D",
+      "answer_text": "Lần thứ XIII"
+    },
+    {
+      "id": 197,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 27,
+      "type": "multiple_choice",
+      "question": "Chọn phương án trả lời đúng. Lời khẳng định của Hồ Chí Minh bao gồm 8 chữ “ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC” được Người đưa ra trong sự kiện lịch sự nào?",
+      "options": {
+        "A": "Hội nghị thành lập Đảng (1930)",
+        "B": "Đọc Tuyên ngôn Độc lập (1945)",
+        "C": "Lời kê gọi toàn quốc kháng chiến (1946)",
+        "D": "Buổi ra mắt Đảng Lao động Việt Nam (1951)"
+      },
+      "answer": "D",
+      "answer_text": "Buổi ra mắt Đảng Lao động Việt Nam (1951)"
+    },
+    {
+      "id": 198,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 28,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh, khối đoạn đoàn kết toàn dân tộc chỉ trở thành lực lượng to lớn, có sức mạnh khi được tập hợp, tổ chức lại thành một khối vững chắc, đó là:",
+      "options": {
+        "A": "Mặt trận dân tộc thống nhất",
+        "B": "Hội liên hiệp các dân tộc",
+        "C": "Hội cựu chiến binh Việt Nam",
+        "D": "Tổ chức công đoàn"
+      },
+      "answer": "A",
+      "answer_text": "Mặt trận dân tộc thống nhất"
+    },
+    {
+      "id": 199,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 29,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện quan điểm của Hồ Chí Minh “Bây giờ có một điểm rất quan trọng, cũng là điểm mẹ. Điểm này mà thực hiện tốt thì đẻ ra con cháu đều tốt: Đó là [.....]”",
+      "options": {
+        "A": "Dân chủ",
+        "B": "Cách mạng",
+        "C": "Đạo đức",
+        "D": "Đoàn kết"
+      },
+      "answer": "C",
+      "answer_text": "Đạo đức"
+    },
+    {
+      "id": 200,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 30,
+      "type": "multiple_choice",
+      "question": "“Đoàn kết, đoàn kết, đại đoàn kết/ Thành công, thành công, đại thành công” thể hiện tư tưởng của Hồ Chí Minh về:",
+      "options": {
+        "A": "Dân chủ",
+        "B": "Đạo đức",
+        "C": "Đoàn kết",
+        "D": "Tự do"
+      },
+      "answer": "C",
+      "answer_text": "Đoàn kết"
+    },
+    {
+      "id": 201,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 31,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh thì yếu tố được coi là “hạt nhân” của khối đại đoàn kết là sự đoàn kết và thống nhất trong:",
+      "options": {
+        "A": "Đảng",
+        "B": "Nhà nước",
+        "C": "Mặt trận Tổ Quốc",
+        "D": "Công đoàn"
+      },
+      "answer": "A",
+      "answer_text": "Đảng"
+    },
+    {
+      "id": 202,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 32,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh: phải lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng là:",
+      "options": {
+        "A": "Vai trò của địa đoàn kết toàn dâ tộc",
+        "B": "Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
+        "C": "Lực lượng của khối đại đoàn kết toàn dân tộc",
+        "D": "Tất cả các đáp án trên đều đúng"
+      },
+      "answer": "B",
+      "answer_text": "Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc"
+    },
+    {
+      "id": 203,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 33,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh thì nơi quy tụ mọi tổ chức và cá nhân yêu nước, tập hợp mọi người dân nước Việt, cả trong nước và kiều bào sinh sống ở nước ngoài. Đó là:",
+      "options": {
+        "A": "Đảng Cộng sản",
+        "B": "Nhà nước",
+        "C": "Công đoàn",
+        "D": "Mặt trận dân tộc thống nhất"
+      },
+      "answer": "D",
+      "answer_text": "Mặt trận dân tộc thống nhất"
+    },
+    {
+      "id": 204,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 34,
+      "type": "multiple_choice",
+      "question": "Mặt trận dân tộc thống nhất được thành lập từ năm bao nhiêu?",
+      "options": {
+        "A": "1920",
+        "B": "1930",
+        "C": "1945",
+        "D": "1975"
+      },
+      "answer": "B",
+      "answer_text": "1930"
+    },
+    {
+      "id": 205,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 35,
+      "type": "multiple_choice",
+      "question": "Tên gọi hiện nay của mặt trận dân tộc thống nhất là”",
+      "options": {
+        "A": "Mặt trận Việt Minh",
+        "B": "Mặt trận Liên Việt",
+        "C": "Mặt trận Tổ quốc Việt Nam",
+        "D": "Không có đáp án nào đúng"
+      },
+      "answer": "C",
+      "answer_text": "Mặt trận Tổ quốc Việt Nam"
+    },
+    {
+      "id": 206,
+      "chapter": 5,
+      "chapter_title": "Chương 5: Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+      "question_number": 36,
+      "type": "multiple_choice",
+      "question": "Hồ Chí Minh tham gia sáng lập Hội liên hiệp thuộc địa tại đâu?",
+      "options": {
+        "A": "Mỹ",
+        "B": "Nga",
+        "C": "Anh",
+        "D": "Pháp"
+      },
+      "answer": "D",
+      "answer_text": "Pháp"
+    },
+    {
+      "id": 207,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 1,
+      "type": "true_false",
+      "question": "Theo Hồ Chí Minh, định hướng xây dựng chính trị trong nền văn hóa mới là Dân quyền. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "B",
+      "answer_text": "Sai"
+    },
+    {
+      "id": 208,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 2,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng: Chính đối với mình, theo Hồ Chí Minh có nghĩa là:",
+      "options": {
+        "A": "Tự cao; khiêm tốn học hỏi; phát triển cái hay, sửa chữa cái dở",
+        "B": "Không cần học hỏi; phát triển cái hay, sửa chữa cái dở; không tự cao",
+        "C": "Xem nhẹ cái hay, mặc kệ cái dở; không tự cao; khiêm tốn học hỏi",
+        "D": "Không tự cao; khiêm tốn học hỏi; phát triển cái hay, sửa chữa cái dở"
+      },
+      "answer": "D",
+      "answer_text": "Không tự cao; khiêm tốn học hỏi; phát triển cái hay, sửa chữa cái dở"
+    },
+    {
+      "id": 209,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 3,
+      "type": "true_false",
+      "question": "Theo Hồ Chí Minh, văn hóa phải phục vụ nhiệm vụ chính trị. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 210,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 4,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng: Chính đối với người, theo Hồ Chí Minh có nghĩa là:",
+      "options": {
+        "A": "Nịnh người trên - khinh người dưới; thật thà; không dối trá",
+        "B": "Không thật thà; không dối trá; không nịnh người trên - không khinh người dưới",
+        "C": "Không nịnh người trên - không khinh người dưới; thật thà; không dối trá",
+        "D": "Dối trá; không nịnh người trên - không khinh người dưới; thật thà"
+      },
+      "answer": "C",
+      "answer_text": "Không nịnh người trên - không khinh người dưới; thật thà; không dối trá"
+    },
+    {
+      "id": 211,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 5,
+      "type": "true_false",
+      "question": "Yếu tố được Hồ Chí Minh đánh giá cao nhất trong giá trị văn hóa dân tộc là Chủ nghĩa yêu nước, đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 212,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 6,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện tư tưởng Hồ Chí Minh về đạo đức cách mạng: “Người cán bộ cách mạng phải có [....]. Mọi việc thành hay bại, chủ chốt là do cán bộ có thấm nhuần đạo đức cách mạng, hay là không”",
+      "options": {
+        "A": "tinh thần yêu nước",
+        "B": "quyền",
+        "C": "lý tưởng",
+        "D": "đạo đức cách mạng"
+      },
+      "answer": "D",
+      "answer_text": "đạo đức cách mạng"
+    },
+    {
+      "id": 213,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 7,
+      "type": "true_false",
+      "question": "Theo Hồ Chí Minh, muốn xây dựng nền đạo đức mới, phải tuân thủ những nguyên tắc: Nói đi đôi với làm, phải nêu gương về đạo đức; Xây đi đôi với chống; Phải tu dưỡng đạo đức suốt đời. Đúng hay sai?",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "answer": "A",
+      "answer_text": "Đúng"
+    },
+    {
+      "id": 214,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 8,
+      "type": "multiple_choice",
+      "question": "Chọn câu trả lời đúng. Theo tư tưởng Hồ Chí Minh: Kiệm là?",
+      "options": {
+        "A": "Tiết kiệm của mình và không tiết kiệm của công",
+        "B": "Mình tiết kiệm và làm cho người khác không biết tiết kiệm",
+        "C": "Tiết kiệm, không lãng phí, không xa xỉ",
+        "D": "Tiết kiệm sức lao động, không tiết kiệm thời gian, tiền của"
+      },
+      "answer": "C",
+      "answer_text": "Tiết kiệm, không lãng phí, không xa xỉ"
+    },
+    {
+      "id": 215,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 9,
+      "type": "fill_in_blank",
+      "question": "Điền từ đúng vào nội dung quan điểm của Hồ Chí Minh được thể hiện trong Di chúc: “Đảng ta là một Đảng cầm quyền. Mỗi đảng viên và cán bộ phải thực sự thấm nhuần đạo đức [......]”",
+      "options": null,
+      "answer": "cách mạng",
+      "answer_text": "cách mạng"
+    },
+    {
+      "id": 216,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 10,
+      "type": "multiple_choice",
+      "question": "Chỉ ra câu trả lời đúng nhất. Theo tư tưởng Hồ Chí Minh: Trong các phẩm chất đạo đức cơ bản của con người Việt Nam trong thời đại mới, phẩm chất đạo đức nào quan trọng nhất, bao trùm nhất?",
+      "options": {
+        "A": "Trung với nước, hiếu với dân",
+        "B": "Yêu thương con người",
+        "C": "Cần, kiệm, liêm, chính, chí công vô tư",
+        "D": "Tinh thần quốc tế trong sáng thủy chung"
+      },
+      "answer": "A",
+      "answer_text": "Trung với nước, hiếu với dân"
+    },
+    {
+      "id": 217,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 11,
+      "type": "multiple_choice",
+      "question": "Chỉ ra câu trả lời đúng nhất. Theo Hồ Chí Minh, định hướng xây dựng xã hội trong nền văn hóa mới là?",
+      "options": {
+        "A": "Tinh thần độc lập tự cường",
+        "B": "Dân quyền",
+        "C": "Biết hy sinh mình, làm lợi cho quần chúng",
+        "D": "Mọi sự nghiệp có liên quan đến phúc lợi của nhân dân trong xã hội"
+      },
+      "answer": "D",
+      "answer_text": "Mọi sự nghiệp có liên quan đến phúc lợi của nhân dân trong xã hội"
+    },
+    {
+      "id": 218,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 12,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện quan điểm sau đây của Hồ Chí Minh: “Văn hóa - văn nghệ là một [....], nghệ sĩ là [.....], tác phẩm văn nghệ là [......] sắc bén trong đấu tranh cách mạng”",
+      "options": {
+        "A": "mặt trận/ chiến sĩ/ vũ khí",
+        "B": "chiến trận/ cán bộ/ vũ khí",
+        "C": "chiến trường/ vũ khí/ chiến sĩ",
+        "D": "cuộc chiến/ binh lính/ vũ khí"
+      },
+      "answer": "A",
+      "answer_text": "mặt trận/ chiến sĩ/ vũ khí"
+    },
+    {
+      "id": 219,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 13,
+      "type": "multiple_choice",
+      "question": "Chỉ ra câu trả lời chính xác. Theo Hồ Chí Minh, tính khoa học của nền văn hóa đòi hỏi phải chống lại những vấn đề nào?",
+      "options": {
+        "A": "Khoa học, tiến bộ, mê tín dị đoan",
+        "B": "Mê tín dị đoan, thần bí, phản khoa học",
+        "C": "Tiến bộ, mê tín dị đoan, thần bí",
+        "D": "Những giá trị truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại"
+      },
+      "answer": "B",
+      "answer_text": "Mê tín dị đoan, thần bí, phản khoa học"
+    },
+    {
+      "id": 220,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 14,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện tư tưởng Hồ Chí Minh về giữ gìn bản sắc dân tộc, tiếp thu văn hóa nhân loại: “Dân ta phải biết [.....]. Cho tường gốc tích nước nhà [....]”",
+      "options": {
+        "A": "sử ta/ của ta",
+        "B": "sống/ Việt Nam",
+        "C": "lao động/ của ta",
+        "D": "sử ta/ Việt Nam"
+      },
+      "answer": "D",
+      "answer_text": "sử ta/ Việt Nam"
+    },
+    {
+      "id": 221,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 15,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện quan điểm sau của Hồ Chí Minh: “Nắm vững [.....], hiểu rõ [......], thường xuyên quan tâm cải thiện [........], nâng cao [........]”",
+      "options": {
+        "A": "dân tâm - dân sinh - dân trí - dân tình",
+        "B": "dân tình - dân tâm - dân sinh - dân trí",
+        "C": "dân trí - dân tình - dân tâm - dân sinh",
+        "D": "dân sinh - dân trí - dân tình - dân tâm"
+      },
+      "answer": "B",
+      "answer_text": "dân tình - dân tâm - dân sinh - dân trí"
+    },
+    {
+      "id": 222,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 16,
+      "type": "fill_in_blank",
+      "question": "Chọn đáp án đúng điền vào chỗ trống theo quan điểm của Hồ Chí Minh: “Trồng người là yêu cầu [......], vừa cấp bách, vừa lâu dài của cách mạng”.",
+      "options": null,
+      "answer": "khách quan",
+      "answer_text": "khách quan"
+    },
+    {
+      "id": 223,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 17,
+      "type": "multiple_choice",
+      "question": "Chỉ ra đáp án đúng: Trong mục tiêu văn hóa giáo dục, theo Hồ Chí Minh học là để:",
+      "options": {
+        "A": "Lấy bằng, làm việc, làm cán bộ",
+        "B": "Làm việc, làm cán bộ, làm người",
+        "C": "Làm cán bộ, làm người, lấy bằng",
+        "D": "Làm người, lấy bằng, làm việc"
+      },
+      "answer": "B",
+      "answer_text": "Làm việc, làm cán bộ, làm người"
+    },
+    {
+      "id": 224,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 18,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng. Theo Hồ Chí Minh, nền giáo dục mới phải làm cho dân tộc chúng ta trở nên một dân tộc như thế nào?",
+      "options": {
+        "A": "Yêu nước, dũng cảm, yêu lao động",
+        "B": "Yêu nước, dũng cảm, lười biếng",
+        "C": "Yêu nước, hèn nhát, lười biếng",
+        "D": "Hẹp hòi, biệt lập, sô vanh"
+      },
+      "answer": "A",
+      "answer_text": "Yêu nước, dũng cảm, yêu lao động"
+    },
+    {
+      "id": 225,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 19,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh, nhân tố tạo nên sức hấp dẫn của chủ nghĩa xã hội được biểu hiện ở chỗ nào?",
+      "options": {
+        "A": "Lý tưởng cao xa",
+        "B": "Mức sống vật chất dồi dào",
+        "C": "Tư tưởng được tự do giải phóng",
+        "D": "Những giá trị đạo đức cao đẹp"
+      },
+      "answer": "D",
+      "answer_text": "Những giá trị đạo đức cao đẹp"
+    },
+    {
+      "id": 226,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 20,
+      "type": "multiple_choice",
+      "question": "Lựa chọn phương án trả lời đúng. Theo tư tưởng Hồ Chí Minh: Việc tu dưỡng đạo đức phải?",
+      "options": {
+        "A": "Kiên trì, bền bỉ trong giai đoạn học phổ thông",
+        "B": "Kiên trì, bền bỉ, rèn luyện suốt đời",
+        "C": "Kiên trì, bền bỉ trong giai đoạn học nghề",
+        "D": "Kiên trì, bền bỉ trong quá trình làm việc"
+      },
+      "answer": "B",
+      "answer_text": "Kiên trì, bền bỉ, rèn luyện suốt đời"
+    },
+    {
+      "id": 227,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 21,
+      "type": "multiple_choice",
+      "question": "Nền văn hóa mới mà chúng ta xây dựng, theo Hồ Chí Minh bao hàm những tính chất nào?",
+      "options": {
+        "A": "Tính lịch sử, tính dân tộc, tính cách mạng",
+        "B": "Tính dân tộc, tính cách mạng, tính khoa học",
+        "C": "Tính cách mạng, tính khoa học, tính đại chúng",
+        "D": "Tính khoa học, tính đại chúng, tính dân tộc"
+      },
+      "answer": "D",
+      "answer_text": "Tính khoa học, tính đại chúng, tính dân tộc"
+    },
+    {
+      "id": 228,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 22,
+      "type": "fill_in_blank",
+      "question": "Chọn từ đúng điền vào chỗ trống: “Chiến lược “trồng người” là một [......], một bộ phận hợp thành của chiến lược phát triển kinh tế - xã hội”.",
+      "options": null,
+      "answer": "trọng tâm",
+      "answer_text": "trọng tâm"
+    },
+    {
+      "id": 229,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 23,
+      "type": "fill_in_blank",
+      "question": "Tạo nên đáp án đúng cho quan điểm của Hồ Chí Minh: “Đạo đức cách mạng không phải trên trời sa xuống. Nó do đấu tranh, [......] bền bỉ hằng ngày mà phát triển và củng cố”",
+      "options": null,
+      "answer": "rèn luyện",
+      "answer_text": "rèn luyện"
+    },
+    {
+      "id": 230,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 24,
+      "type": "fill_in_blank",
+      "question": "Điền từ vào luận điểm của Hồ Chí Minh “Người cách mạng phải có [......] cách mạng làm nền tảng mới hoàn thành nhiệm vụ cách mạng vẻ vang.”",
+      "options": null,
+      "answer": "đạo đức",
+      "answer_text": "đạo đức"
+    },
+    {
+      "id": 231,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 25,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh, chính trị được giải phóng thì:",
+      "options": {
+        "A": "Mở đường cho văn hoá phát triển",
+        "B": "Kìm hãm văn hoá phát triển",
+        "C": "Không ảnh hưởng đến văn hoá",
+        "D": "Tất cả các phương án trên đều đúng"
+      },
+      "answer": "A",
+      "answer_text": "Mở đường cho văn hoá phát triển"
+    },
+    {
+      "id": 232,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 26,
+      "type": "multiple_choice",
+      "question": "Tìm ra phương án sai về nguyên tắc rèn luyện đạo đức cách mạng của Hồ Chí Minh?",
+      "options": {
+        "A": "Nói đi đôi với làm",
+        "B": "Xây đi đôi với chống",
+        "C": "Nói mà không làm",
+        "D": "Phải tu dưỡng đạo đức suốt đời"
+      },
+      "answer": "C",
+      "answer_text": "Nói mà không làm"
+    },
+    {
+      "id": 233,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 27,
+      "type": "multiple_choice",
+      "question": "So sánh để thấy được những hạn chế mà Hồ Chí Minh chỉ ra trong nền giáo dục phong kiến?",
+      "options": {
+        "A": "Tầm chương, kinh viện; thực tế; nam nữ bình đẳng",
+        "B": "Xa rời thực tế; nam nữ bình đẳng; tầm chương, kinh viện",
+        "C": "Bất bình đẳng, trọng nam khinh nữ; thực tế; tầm chương, kinh viện",
+        "D": "Tầm chương, kinh viện; xa rời thực tế; bất bình đẳng, trọng nam khinh nữ"
+      },
+      "answer": "D",
+      "answer_text": "Tầm chương, kinh viện; xa rời thực tế; bất bình đẳng, trọng nam khinh nữ"
+    },
+    {
+      "id": 234,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 28,
+      "type": "multiple_choice",
+      "question": "Hoàn thiện tư tưởng Hồ Chí Minh về đạo đức cách mạng: “Việc nước lấy [...] làm cốt cán. Việc đoàn thể lấy [....] làm cốt cán. Cán bộ lấy [...] làm cốt cán”",
+      "options": {
+        "A": "dân/ nước/ đạo đức",
+        "B": "công nhân/ nông dân/ trí thức",
+        "C": "tự do/ độc lập/ hạnh phúc",
+        "D": "đoàn thể/ cán bộ/ đạo đức"
+      },
+      "answer": "D",
+      "answer_text": "đoàn thể/ cán bộ/ đạo đức"
+    },
+    {
+      "id": 235,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 29,
+      "type": "multiple_choice",
+      "question": "“Dân ta phải biết sử ta. Cho tường gốc tích nước nhà Việt Nam” thể hiện tư tưởng của Hồ Chí Minh về:",
+      "options": {
+        "A": "Đạo đức",
+        "B": "Văn hóa",
+        "C": "Con người",
+        "D": "Giáo dục"
+      },
+      "answer": "B",
+      "answer_text": "Văn hóa"
+    },
+    {
+      "id": 236,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 30,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh, điều gì “soi đường cho quốc dân đi”",
+      "options": {
+        "A": "Kinh tế",
+        "B": "Chính trị",
+        "C": "Văn hóa chính trị",
+        "D": "Văn hóa đạo đức"
+      },
+      "answer": "C",
+      "answer_text": "Văn hóa chính trị"
+    },
+    {
+      "id": 237,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 31,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh thì yếu tố nào là gốc, là nền tảng, là sức mạnh, là tiêu chuẩn hàng đầu của người cách mạng?",
+      "options": {
+        "A": "Đạo đức",
+        "B": "Văn hóa",
+        "C": "Con người",
+        "D": "Giáo dục"
+      },
+      "answer": "A",
+      "answer_text": "Đạo đức"
+    },
+    {
+      "id": 238,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 32,
+      "type": "multiple_choice",
+      "question": "Trong Di chúc, Hồ Chí Minh viết “Đảng ta là một Đảng cầm quyền. Mỗi đảng viên và cán bộ phải thực sự thấm nhuần [....]” hãy hoàn thiện quan điểm trên.",
+      "options": {
+        "A": "Pháp luật",
+        "B": "Quyền dân chủ",
+        "C": "Tinh thần yêu nước",
+        "D": "Đạo đức cách mạng"
+      },
+      "answer": "D",
+      "answer_text": "Đạo đức cách mạng"
+    },
+    {
+      "id": 239,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 33,
+      "type": "multiple_choice",
+      "question": "Theo Hồ Chí Minh: Nếu đạo đức là tiêu chuẩn cho mục đích hành động thì yếu tố nào phương tiện thực hiện mục đích đó?",
+      "options": {
+        "A": "Cần",
+        "B": "Tài",
+        "C": "Kiệm",
+        "D": "Liêm"
+      },
+      "answer": "B",
+      "answer_text": "Tài"
+    },
+    {
+      "id": 240,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 34,
+      "type": "multiple_choice",
+      "question": "Quan điểm của Hồ Chí Minh về nguyên tắc xây dựng đạo đức là:",
+      "options": {
+        "A": "Nói đi đôi với làm, nêu gương về đạo đức",
+        "B": "Xây đi đôi với chống",
+        "C": "Tu dưỡng đạo đức suốt đời",
+        "D": "Cả A,B,C"
+      },
+      "answer": "D",
+      "answer_text": "Cả A,B,C"
+    },
+    {
+      "id": 241,
+      "chapter": 6,
+      "chapter_title": "Chương 6: Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người",
+      "question_number": 35,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng để hoàn thiện câu nói của Hồ Chí Minh “hiên, dữ đâu là tính sẵn. Phần nhiều do [....] mà nên”",
+      "options": {
+        "A": "Học hành",
+        "B": "Lao động",
+        "C": "Giáo dục",
+        "D": "Yêu nước"
+      },
+      "answer": "C",
+      "answer_text": "Giáo dục"
+    }
+  ]
+}

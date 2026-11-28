@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập Trắc nghiệm Tư tưởng Hồ Chí Minh</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Ôn tập Tư tưởng Hồ Chí Minh</h1>
+        <p id="subtitle">Ngân hàng 241 câu hỏi trắc nghiệm &amp; điền khuyết có đáp án</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-white" id="btnToggleShowAllAns" title="Hiện/ẩn đáp án tất cả câu đang hiển thị">
+          👁️ Hiện đáp án
+        </button>
+        <button class="btn btn-white" id="btnDownloadJson" title="Tải xuống file tthcm_quiz.json">
+          ⬇️ Tải JSON
+        </button>
+        <label class="btn btn-white" style="cursor:pointer;">
+          📂 Nạp JSON khác
+          <input type="file" id="fileJsonInput" accept=".json" style="display:none;" />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Sidebar Controls -->
+    <aside class="sidebar">
+      <div class="panel" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="control-group">
+          <label>Chế độ học</label>
+          <div class="mode-tabs">
+            <button class="mode-tab active" data-mode="single">Từng câu</button>
+            <button class="mode-tab" data-mode="list">Danh sách</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="chapterSelect">Chọn Chương</label>
+          <select id="chapterSelect"></select>
+        </div>
+
+        <div class="control-group">
+          <label for="typeSelect">Loại câu hỏi</label>
+          <select id="typeSelect">
+            <option value="all">Tất cả loại câu (241)</option>
+            <option value="multiple_choice">Trắc nghiệm 4 lựa chọn</option>
+            <option value="true_false">Đúng / Sai</option>
+            <option value="fill_in_blank">Điền khuyết</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="searchInput">Tìm kiếm câu hỏi</label>
+          <input type="text" id="searchInput" placeholder="Nhập từ khóa..." />
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="chkShuffle" />
+          <span>Trộn thứ tự câu hỏi</span>
+        </label>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="chkInstantCheck" checked />
+          <span>Chấm điểm ngay khi chọn</span>
+        </label>
+
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-outline" id="btnReset" style="flex:1;">🔄 Làm lại</button>
+          <button class="btn btn-success" id="btnGradeAll" style="flex:1;">✅ Nộp bài</button>
+        </div>
+      </div>
+
+      <div class="panel" style="display:flex; flex-direction:column; gap:12px;">
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-val blue" id="statDone">0/0</div>
+            <div class="stat-lbl">Đã làm</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val green" id="statCorrect">0</div>
+            <div class="stat-lbl">Đúng</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val red" id="statWrong">0</div>
+            <div class="stat-lbl">Sai</div>
+          </div>
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="progressBar"></div>
+        </div>
+        <div class="control-group">
+          <label>Danh sách câu hỏi</label>
+          <div class="q-nav-grid" id="qNavGrid"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <section id="quizContainer"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
